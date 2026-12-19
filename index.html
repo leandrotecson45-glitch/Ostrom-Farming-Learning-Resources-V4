@@ -6007,12 +6007,29 @@ const FGRM_EMAIL = "leandrotecson45@gmail.com";
         body:JSON.stringify(body)
       });
       const data=await res.json().catch(()=>({}));
-      if(!res.ok || data.success==="false" || data.success===false) throw new Error(data.message||"failed");
+      if(!res.ok || data.success==="false" || data.success===false){
+        const e=new Error(data.message||("HTTP "+res.status)); e.fromServer=true; throw e;
+      }
       try{localStorage.setItem("fgrmLast",String(Date.now()))}catch(_){}
       $("fgrmRef").textContent=ref;
       form.style.display="none"; $("fgrmDone").style.display="block"; $("fgrmDone").focus();
     }catch(err){
-      showErr("Hindi naipadala. Pakisuri ang internet at subukan ulit.");
+      let m;
+      if(err.fromServer){
+        m="Sinagot ng email service: \""+err.message+"\"";
+        if(/activat/i.test(err.message)) m+=" \u2192 Buksan ang email mo (tingnan din ang Spam), hanapin ang mensahe mula sa FormSubmit at i-click ang Activate, tapos subukan ulit.";
+      }else if(location.protocol==="file:"){
+        m="Hindi gagana ang pagpapadala kapag binuksan lang bilang file. I-upload muna ang portal sa hosting (https) at doon subukan.";
+      }else if(!navigator.onLine){
+        m="Walang internet. Pakisuri ang connection at subukan ulit.";
+      }else{
+        m="Hindi maabot ang email service (maaaring naka-block ang formsubmit.co sa network o sa hosting na gamit mo).";
+      }
+      const sub=encodeURIComponent(body._subject);
+      const mb=encodeURIComponent("Uri: "+type+"\nPaksa: "+body["Paksa"]+"\nLugar: "+body["Barangay / Lugar"]+"\n\n"+text+"\n\nRef: "+ref);
+      showErr(m);
+      status.insertAdjacentHTML("beforeend",'<br><a href="mailto:'+FGRM_EMAIL+'?subject='+sub+'&body='+mb+'" style="color:inherit;text-decoration:underline">Ipadala na lang gamit ang email app ko</a>');
+      console.error("FGRM send failed:",err);
     }finally{
       btn.disabled=false; btn.textContent="Ipadala";
     }
