@@ -1,0 +1,6028 @@
+<!DOCTYPE html>
+<html lang="tl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<meta name="theme-color"
+content="#27323a">
+
+<meta name="description"
+content="Ostrom Climate - Alternate Wetting and Drying Farmer Learning Resource">
+
+<link rel="preconnect" href="https://i.ytimg.com">
+
+<!-- HOME SCREEN ICON: ilagay ang mga PNG file sa parehong folder ng index.html -->
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AWD Learning">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<title>
+Ostrom Climate | AWD Farmer Learning
+</title>
+
+
+<style>
+
+/* =========================================================
+   OSTROM CLIMATE - AWD FARMER LEARNING
+   MOBILE FIRST PROFESSIONAL DESIGN
+========================================================= */
+
+:root{
+
+--green:#333F48;
+--green-dark:#27323a;
+--green-deep:#1d252b;
+
+--green-light:#e8f4fb;
+--green-soft:#f5f9fc;
+
+--lime:#62B5E5;
+
+--blue:#62B5E5;
+
+--yellow:#f5c84b;
+
+--red:#dc3545;
+--red-light:#fff0f0;
+
+--correct:#20a15a;
+--correct-light:#e8f7ed;
+
+--text:#1f2a32;
+--muted:#5f6b75;
+
+--white:#ffffff;
+
+--border:#d3e1ea;
+
+--shadow:
+0 15px 45px rgba(29,37,43,.09);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:
+-apple-system,
+BlinkMacSystemFont,
+"Segoe UI",
+Roboto,
+Arial,
+sans-serif;
+
+color:var(--text);
+
+background:
+
+radial-gradient(
+circle at 0% 0%,
+rgba(98,181,229,.13),
+transparent 25%
+),
+
+radial-gradient(
+circle at 100% 15%,
+rgba(98,181,229,.08),
+transparent 25%
+),
+
+linear-gradient(
+180deg,
+#ffffff 0%,
+#eaf4fa 100%
+);
+
+line-height:1.6;
+
+overflow-x:hidden;
+
+}
+
+button,
+a,
+label{
+
+-webkit-tap-highlight-color:transparent;
+
+}
+
+
+/* =========================================================
+HEADER
+========================================================= */
+
+header{
+
+position:sticky;
+
+top:0;
+
+z-index:9999;
+
+background:
+rgba(255,255,255,.96);
+
+backdrop-filter:
+blur(18px);
+
+border-bottom:
+1px solid
+rgba(51,63,72,.10);
+
+}
+
+.navbar{
+
+max-width:1180px;
+
+height:68px;
+
+margin:auto;
+
+padding:
+0 18px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:9px;
+
+color:
+var(--green-dark);
+
+font-size:16px;
+
+font-weight:950;
+
+}
+
+.logo-mark{
+
+width:42px;
+
+height:62px;
+
+border-radius:0px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+color:white;
+
+font-size:21px;
+
+background:
+linear-gradient(
+135deg,
+var(--green-dark),
+var(--lime)
+);
+
+box-shadow:
+0 7px 20px
+rgba(51,63,72,.20);
+
+}
+
+.nav-links{
+
+list-style:none;
+
+display:flex;
+
+gap:3px;
+
+}
+
+.nav-links a{
+
+display:block;
+
+padding:
+9px 10px;
+
+border-radius:10px;
+
+color:#3d4a54;
+
+text-decoration:none;
+
+font-size:15px;
+
+font-weight:850;
+
+transition:.2s;
+
+}
+
+.nav-links a:hover{
+
+background:
+var(--green-light);
+
+color:
+var(--green);
+
+}
+
+.menu-btn{
+
+display:none;
+
+width:43px;
+
+height:43px;
+
+border:0;
+
+border-radius:12px;
+
+background:
+var(--green);
+
+color:white;
+
+font-size:21px;
+
+cursor:pointer;
+
+}
+
+
+/* =========================================================
+HERO
+========================================================= */
+
+.hero{
+
+max-width:1180px;
+
+margin:auto;
+
+padding:
+58px 18px
+38px;
+
+display:grid;
+
+grid-template-columns:
+1fr
+.95fr;
+
+gap:48px;
+
+align-items:center;
+
+}
+
+.badge{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:7px;
+
+padding:
+7px 12px;
+
+border-radius:100px;
+
+background:
+var(--green-light);
+
+color:
+var(--green);
+
+font-size:13px;
+
+font-weight:950;
+
+letter-spacing:1.2px;
+
+text-transform:uppercase;
+
+margin-bottom:17px;
+
+}
+
+.hero h1{
+
+color:
+var(--green-dark);
+
+font-size:
+clamp(40px,5vw,66px);
+
+line-height:1.03;
+
+letter-spacing:-2.7px;
+
+margin-bottom:19px;
+
+}
+
+.hero h1 span{
+
+color:
+var(--lime);
+
+}
+
+.hero-description{
+
+max-width:600px;
+
+color:
+var(--muted);
+
+font-size:15px;
+
+margin-bottom:26px;
+
+}
+
+.hero-actions{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+}
+
+.btn{
+
+min-height:49px;
+
+padding:
+0 18px;
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:7px;
+
+border-radius:13px;
+
+text-decoration:none;
+
+font-size:15px;
+
+font-weight:950;
+
+transition:.25s;
+
+}
+
+.btn-primary{
+
+background:
+var(--green);
+
+color:white;
+
+box-shadow:
+0 9px 24px
+rgba(51,63,72,.20);
+
+}
+
+.btn-primary:hover{
+
+background:
+var(--green-dark);
+
+transform:
+translateY(-2px);
+
+}
+
+.btn-secondary{
+
+background:white;
+
+color:
+var(--green);
+
+border:
+1px solid
+var(--border);
+
+}
+
+
+/* =========================================================
+HERO PHOTO
+========================================================= */
+
+.hero-photo{
+
+position:relative;
+
+}
+
+.hero-photo img{
+
+width:100%;
+
+aspect-ratio:4 / 3;
+
+display:block;
+
+object-fit:cover;
+
+border-radius:27px;
+
+box-shadow:
+0 25px 65px
+rgba(29,37,43,.19);
+
+}
+
+.photo-label{
+
+position:absolute;
+
+left:16px;
+
+bottom:16px;
+
+padding:
+9px 13px;
+
+border-radius:12px;
+
+background:
+rgba(255,255,255,.94);
+
+color:
+var(--green-dark);
+
+font-size:13px;
+
+font-weight:950;
+
+box-shadow:
+0 7px 20px
+rgba(0,0,0,.10);
+
+}
+
+
+/* =========================================================
+QUICK INFO
+========================================================= */
+
+.quick-info{
+
+max-width:1080px;
+
+margin:auto;
+
+padding:
+0 18px;
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:13px;
+
+}
+
+.quick-card{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:16px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:18px;
+
+box-shadow:
+0 7px 22px
+rgba(29,37,43,.05);
+
+}
+
+.quick-icon{
+
+width:45px;
+
+height:45px;
+
+flex-shrink:0;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:13px;
+
+background:
+var(--green-light);
+
+font-size:20px;
+
+}
+
+.quick-card strong{
+
+display:block;
+
+color:
+var(--green-dark);
+
+font-size:15px;
+
+}
+
+.quick-card span{
+
+display:block;
+
+color:
+var(--muted);
+
+font-size:13px;
+
+}
+
+
+/* =========================================================
+SECTIONS
+========================================================= */
+
+section{
+
+max-width:1180px;
+
+margin:auto;
+
+padding:
+75px 18px;
+
+}
+
+.section-heading{
+
+max-width:700px;
+
+margin:
+0 auto
+38px;
+
+text-align:center;
+
+}
+
+.section-label{
+
+display:inline-block;
+
+margin-bottom:7px;
+
+color:
+var(--green);
+
+font-size:13px;
+
+font-weight:950;
+
+letter-spacing:1.5px;
+
+text-transform:uppercase;
+
+}
+
+.section-heading h2{
+
+color:
+var(--green-dark);
+
+font-size:
+clamp(30px,4vw,45px);
+
+line-height:1.12;
+
+margin-bottom:9px;
+
+}
+
+.section-heading p{
+
+color:
+var(--muted);
+
+font-size:15px;
+
+}
+
+
+/* =========================================================
+CARDS
+========================================================= */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:17px;
+
+}
+
+.card{
+
+padding:24px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:21px;
+
+box-shadow:
+0 8px 25px
+rgba(29,37,43,.055);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:
+translateY(-5px);
+
+box-shadow:
+var(--shadow);
+
+}
+
+.card-icon{
+
+width:50px;
+
+height:50px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin-bottom:16px;
+
+border-radius:15px;
+
+background:
+var(--green-light);
+
+font-size:23px;
+
+}
+
+.card h3{
+
+color:
+var(--green-dark);
+
+font-size:16px;
+
+margin-bottom:8px;
+
+}
+
+.card p{
+
+color:
+var(--muted);
+
+font-size:15px;
+
+}
+
+
+/* =========================================================
+BENEFITS
+========================================================= */
+
+.benefits{
+
+display:grid;
+
+grid-template-columns:
+repeat(2,1fr);
+
+gap:14px;
+
+}
+
+.benefit{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:13px;
+
+padding:19px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:18px;
+
+}
+
+.benefit-icon{
+
+width:42px;
+
+height:42px;
+
+flex-shrink:0;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:12px;
+
+background:
+var(--green-light);
+
+font-size:18px;
+
+}
+
+.benefit h3{
+
+color:
+var(--green-dark);
+
+font-size:16px;
+
+margin-bottom:4px;
+
+}
+
+.benefit p{
+
+color:
+var(--muted);
+
+font-size:14px;
+
+}
+
+
+/* =========================================================
+GUIDE
+========================================================= */
+
+.rules-box{
+
+padding:32px;
+
+border-radius:28px;
+
+background:
+linear-gradient(
+135deg,
+#e8f4fb,
+#f5f9fc
+);
+
+border:
+1px solid
+#d3e6f3;
+
+}
+
+.rules-title{
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+.rules-title h2{
+
+color:
+var(--green-dark);
+
+font-size:29px;
+
+}
+
+.rules-title p{
+
+color:
+var(--muted);
+
+font-size:15px;
+
+}
+
+.rules-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(2,1fr);
+
+gap:13px;
+
+}
+
+.rule{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:12px;
+
+padding:18px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:16px;
+
+}
+
+.rule-number{
+
+width:34px;
+
+height:34px;
+
+flex-shrink:0;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:
+var(--green);
+
+color:white;
+
+font-size:14px;
+
+font-weight:950;
+
+}
+
+.rule h3{
+
+color:
+var(--green-dark);
+
+font-size:15px;
+
+margin-bottom:4px;
+
+}
+
+.rule p{
+
+color:
+var(--muted);
+
+font-size:14px;
+
+}
+
+
+/* =========================================================
+VIDEO
+========================================================= */
+
+.video-learning{
+
+max-width:600px;
+
+margin:auto;
+
+}
+
+.youtube-player{
+
+position:relative;
+
+width:100%;
+
+max-width:480px;
+
+margin:auto;
+
+aspect-ratio:9 / 16;
+
+overflow:hidden;
+
+border-radius:26px;
+
+background:#050805;
+
+box-shadow:
+0 25px 65px
+rgba(0,0,0,.25);
+
+}
+
+.youtube-player iframe{
+
+position:absolute;
+
+inset:0;
+
+width:100%;
+
+height:100%;
+
+border:0;
+
+background:#000;
+
+}
+
+.big-play{
+
+position:absolute;
+
+left:50%;
+
+top:50%;
+
+z-index:20;
+
+width:92px;
+
+height:92px;
+
+transform:
+translate(-50%,-50%);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border:0;
+
+border-radius:50%;
+
+background:
+rgba(51,63,72,.97);
+
+color:white;
+
+cursor:pointer;
+
+box-shadow:
+0 12px 38px
+rgba(0,0,0,.38);
+
+transition:
+.2s ease;
+
+}
+
+.big-play span{
+
+margin-left:6px;
+
+font-size:39px;
+
+line-height:1;
+
+}
+
+.big-play:hover{
+
+transform:
+translate(-50%,-50%)
+scale(1.08);
+
+background:
+var(--green-dark);
+
+}
+
+.video-top-label{
+
+position:absolute;
+
+top:14px;
+
+left:14px;
+
+z-index:8;
+
+display:flex;
+
+align-items:center;
+
+gap:7px;
+
+padding:
+8px 11px;
+
+border-radius:9px;
+
+background:
+rgba(0,0,0,.58);
+
+backdrop-filter:
+blur(8px);
+
+color:white;
+
+font-size:12px;
+
+font-weight:950;
+
+letter-spacing:.8px;
+
+}
+
+.video-dot{
+
+width:7px;
+
+height:7px;
+
+border-radius:50%;
+
+background:
+var(--lime);
+
+}
+
+.video-bottom{
+
+position:absolute;
+
+left:0;
+
+right:0;
+
+bottom:0;
+
+z-index:8;
+
+display:flex;
+
+align-items:flex-end;
+
+justify-content:space-between;
+
+gap:10px;
+
+padding:
+65px 16px
+17px;
+
+background:
+linear-gradient(
+transparent,
+rgba(0,0,0,.88)
+);
+
+color:white;
+
+pointer-events:none;
+
+}
+
+.video-bottom strong{
+
+display:block;
+
+font-size:15px;
+
+line-height:1.3;
+
+}
+
+.video-bottom small{
+
+display:block;
+
+margin-top:3px;
+
+color:
+rgba(255,255,255,.68);
+
+font-size:12px;
+
+}
+
+.video-more{
+
+font-size:25px;
+
+}
+
+.video-info{
+
+margin-top:13px;
+
+padding:16px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:17px;
+
+box-shadow:
+0 7px 22px
+rgba(29,37,43,.055);
+
+}
+
+.channel{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.channel-icon{
+
+width:42px;
+
+height:42px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:
+linear-gradient(
+135deg,
+var(--green-dark),
+var(--lime)
+);
+
+color:white;
+
+font-size:19px;
+
+}
+
+.channel strong{
+
+display:block;
+
+color:
+var(--green-dark);
+
+font-size:15px;
+
+}
+
+.channel span{
+
+display:block;
+
+color:
+var(--muted);
+
+font-size:13px;
+
+}
+
+.video-text{
+
+margin-top:13px;
+
+padding-top:13px;
+
+border-top:
+1px solid
+#eceff2;
+
+color:
+var(--muted);
+
+font-size:14px;
+
+}
+
+
+/* =========================================================
+OBSERVATION WELL
+========================================================= */
+
+.observation-box{
+
+display:grid;
+
+grid-template-columns:
+1fr
+380px;
+
+gap:42px;
+
+align-items:center;
+
+padding:37px;
+
+border-radius:29px;
+
+background:
+linear-gradient(
+135deg,
+#e8f4fb,
+#f5f9fc
+);
+
+border:
+1px solid
+#d3e6f3;
+
+}
+
+.observation-content h2{
+
+color:
+var(--green-dark);
+
+font-size:
+clamp(30px,4vw,43px);
+
+line-height:1.1;
+
+margin-bottom:12px;
+
+}
+
+.observation-content > p{
+
+color:
+var(--muted);
+
+font-size:15px;
+
+margin-bottom:19px;
+
+}
+
+.check-list{
+
+list-style:none;
+
+}
+
+.check-list li{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:9px;
+
+margin-bottom:10px;
+
+color:#3d4a54;
+
+font-size:14px;
+
+}
+
+.check{
+
+width:21px;
+
+height:21px;
+
+flex-shrink:0;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:
+var(--green);
+
+color:white;
+
+font-size:13px;
+
+}
+
+.note-box{
+
+margin-top:20px;
+
+padding:15px;
+
+border-radius:14px;
+
+background:
+#fff9e7;
+
+border:
+1px solid
+#f1df9b;
+
+color:
+#695817;
+
+font-size:13px;
+
+}
+
+.observation-video{
+
+width:100%;
+
+max-width:360px;
+
+margin:auto;
+
+aspect-ratio:9 / 16;
+
+padding:5px;
+
+background:#06140c;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:
+var(--shadow);
+
+}
+
+.observation-video iframe{
+
+width:100%;
+
+height:100%;
+
+border:0;
+
+border-radius:20px;
+
+background:#000;
+
+}
+
+
+/* =========================================================
+QUIZ HEADER
+========================================================= */
+
+.quiz-wrapper{
+
+max-width:800px;
+
+margin:auto;
+
+}
+
+.daily-banner{
+
+padding:
+21px;
+
+margin-bottom:16px;
+
+border-radius:22px;
+
+background:
+linear-gradient(
+135deg,
+var(--green-dark),
+var(--green)
+);
+
+color:white;
+
+box-shadow:
+0 14px 35px
+rgba(38,47,54,.20);
+
+}
+
+.daily-top{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:15px;
+
+margin-bottom:12px;
+
+}
+
+.daily-label{
+
+font-size:13px;
+
+font-weight:950;
+
+letter-spacing:1.4px;
+
+text-transform:uppercase;
+
+opacity:.78;
+
+}
+
+.daily-date{
+
+font-size:14px;
+
+font-weight:800;
+
+opacity:.86;
+
+}
+
+.daily-banner h3{
+
+font-size:24px;
+
+line-height:1.15;
+
+margin-bottom:5px;
+
+}
+
+.daily-banner p{
+
+font-size:14px;
+
+opacity:.76;
+
+}
+
+.quiz-progress{
+
+height:7px;
+
+margin-top:17px;
+
+overflow:hidden;
+
+border-radius:20px;
+
+background:
+rgba(255,255,255,.16);
+
+}
+
+.quiz-progress-bar{
+
+height:100%;
+
+width:0%;
+
+border-radius:20px;
+
+background:
+var(--lime);
+
+transition:.4s;
+
+}
+
+
+/* =========================================================
+QUIZ
+========================================================= */
+
+.quiz{
+
+padding:28px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:24px;
+
+box-shadow:
+var(--shadow);
+
+}
+
+.question{
+
+padding-bottom:22px;
+
+margin-bottom:22px;
+
+border-bottom:
+1px solid
+var(--border);
+
+}
+
+.question:last-of-type{
+
+border-bottom:0;
+
+}
+
+.question h3{
+
+color:
+var(--green-dark);
+
+font-size:14px;
+
+margin-bottom:11px;
+
+}
+
+.option{
+
+position:relative;
+
+display:flex;
+
+align-items:flex-start;
+
+gap:9px;
+
+padding:
+12px;
+
+margin-bottom:6px;
+
+background:
+#f5f9fc;
+
+border:
+1px solid
+var(--border);
+
+border-radius:11px;
+
+cursor:pointer;
+
+font-size:15px;
+
+transition:
+background .25s,
+border-color .25s,
+transform .2s;
+
+}
+
+.option:hover{
+
+background:
+var(--green-light);
+
+border-color:
+#c8d9e6;
+
+}
+
+.option input{
+
+margin-top:3px;
+
+accent-color:
+var(--green);
+
+}
+
+
+/* =========================================================
+CORRECT / WRONG
+========================================================= */
+
+.option.correct-option{
+
+background:
+var(--correct-light) !important;
+
+border:
+2px solid
+var(--correct) !important;
+
+color:
+#27323a;
+
+font-weight:800;
+
+}
+
+.option.correct-option::after{
+
+content:
+"✓ CORRECT";
+
+margin-left:auto;
+
+padding:
+4px 7px;
+
+border-radius:
+7px;
+
+background:
+var(--correct);
+
+color:white;
+
+font-size:12px;
+
+font-weight:950;
+
+white-space:nowrap;
+
+}
+
+.option.wrong-answer{
+
+background:
+var(--red-light) !important;
+
+border:
+2px solid
+var(--red) !important;
+
+color:
+#a51e2b;
+
+font-weight:800;
+
+}
+
+.option.wrong-answer::after{
+
+content:
+"✕ WRONG";
+
+margin-left:auto;
+
+padding:
+4px 7px;
+
+border-radius:
+7px;
+
+background:
+var(--red);
+
+color:white;
+
+font-size:12px;
+
+font-weight:950;
+
+white-space:nowrap;
+
+}
+
+.quiz-feedback{
+
+margin-top:
+11px;
+
+padding:
+11px 13px;
+
+border-radius:
+10px;
+
+font-size:
+14px;
+
+font-weight:
+700;
+
+}
+
+.correct-feedback{
+
+background:
+var(--correct-light);
+
+color:
+#333F48;
+
+border:
+1px solid
+#c8d9e6;
+
+}
+
+.wrong-feedback{
+
+background:
+var(--red-light);
+
+color:
+#b42332;
+
+border:
+1px solid
+#f0bdc2;
+
+}
+
+.unanswered-feedback{
+
+background:
+#fff8df;
+
+color:
+#79610b;
+
+border:
+1px solid
+#ead898;
+
+}
+
+
+/* =========================================================
+QUIZ BUTTON
+========================================================= */
+
+.quiz-button{
+
+width:100%;
+
+min-height:54px;
+
+border:0;
+
+border-radius:14px;
+
+background:
+var(--green);
+
+color:white;
+
+font-size:16px;
+
+font-weight:950;
+
+cursor:pointer;
+
+box-shadow:
+0 8px 20px
+rgba(51,63,72,.18);
+
+transition:.2s;
+
+}
+
+.quiz-button:hover{
+
+background:
+var(--green-dark);
+
+transform:
+translateY(-1px);
+
+}
+
+.quiz-result{
+
+display:none;
+
+margin-top:16px;
+
+padding:20px;
+
+border-radius:16px;
+
+text-align:center;
+
+font-size:15px;
+
+font-weight:900;
+
+}
+
+.score-number{
+
+font-size:45px;
+
+line-height:1;
+
+font-weight:950;
+
+margin-bottom:8px;
+
+}
+
+.score-number span{
+
+font-size:20px;
+
+opacity:.55;
+
+}
+
+.score-message{
+
+font-size:15px;
+
+line-height:1.6;
+
+}
+
+.retake-button{
+
+margin-top:12px;
+
+min-height:42px;
+
+padding:
+0 17px;
+
+border:
+1px solid
+var(--green);
+
+border-radius:11px;
+
+background:white;
+
+color:
+var(--green);
+
+font-size:14px;
+
+font-weight:900;
+
+cursor:pointer;
+
+}
+
+
+/* =========================================================
+TIMELINE
+========================================================= */
+
+.timeline{
+
+max-width:850px;
+
+margin:auto;
+
+position:relative;
+
+}
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+top:10px;
+
+bottom:10px;
+
+left:23px;
+
+width:2px;
+
+background:
+#c8d9e6;
+
+}
+
+.timeline-item{
+
+position:relative;
+
+display:flex;
+
+gap:17px;
+
+margin-bottom:19px;
+
+}
+
+.timeline-icon{
+
+width:47px;
+
+height:47px;
+
+flex-shrink:0;
+
+position:relative;
+
+z-index:2;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:
+var(--green);
+
+color:white;
+
+font-size:15px;
+
+font-weight:950;
+
+}
+
+.timeline-content{
+
+flex:1;
+
+padding:
+16px 18px;
+
+background:white;
+
+border:
+1px solid
+var(--border);
+
+border-radius:16px;
+
+}
+
+.timeline-content h3{
+
+color:
+var(--green-dark);
+
+font-size:16px;
+
+margin-bottom:4px;
+
+}
+
+.timeline-content p{
+
+color:
+var(--muted);
+
+font-size:14px;
+
+}
+
+
+/* =========================================================
+CTA
+========================================================= */
+
+.cta{
+
+max-width:1080px;
+
+margin:
+5px auto
+60px;
+
+padding:
+42px 25px;
+
+border-radius:28px;
+
+text-align:center;
+
+color:white;
+
+background:
+linear-gradient(
+135deg,
+var(--green-dark),
+var(--green)
+);
+
+box-shadow:
+0 20px 55px
+rgba(38,47,54,.20);
+
+}
+
+.cta h2{
+
+font-size:29px;
+
+margin-bottom:8px;
+
+}
+
+.cta p{
+
+max-width:620px;
+
+margin:auto;
+
+opacity:.82;
+
+font-size:15px;
+
+}
+
+
+/* =========================================================
+FOOTER
+========================================================= */
+
+footer{
+
+padding:
+43px 18px;
+
+background:
+var(--green-deep);
+
+color:white;
+
+}
+
+.footer{
+
+max-width:1100px;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.footer-logo{
+
+font-size:17px;
+
+font-weight:950;
+
+margin-bottom:6px;
+
+}
+
+.footer p{
+
+font-size:14px;
+
+opacity:.68;
+
+}
+
+.footer-disclaimer{
+
+max-width:720px;
+
+margin:
+18px auto 0;
+
+padding-top:17px;
+
+border-top:
+1px solid
+rgba(255,255,255,.12);
+
+font-size:12px;
+
+line-height:1.6;
+
+opacity:.52;
+
+}
+
+.footer-bottom{
+
+margin-top:17px;
+
+font-size:12px;
+
+opacity:.40;
+
+}
+
+
+/* =========================================================
+REVEAL
+========================================================= */
+
+.reveal{
+
+opacity:0;
+
+transform:
+translateY(18px);
+
+transition:
+opacity .65s ease,
+transform .65s ease;
+
+}
+
+.reveal.show{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+
+/* =========================================================
+TABLET
+========================================================= */
+
+@media(max-width:850px){
+
+.navbar{
+height:64px;
+}
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+
+display:none;
+
+position:absolute;
+
+top:64px;
+
+left:0;
+
+right:0;
+
+padding:
+8px 15px
+13px;
+
+flex-direction:column;
+
+background:white;
+
+box-shadow:
+0 15px 30px
+rgba(0,0,0,.08);
+
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.nav-links a{
+padding:12px;
+}
+
+.hero{
+
+grid-template-columns:1fr;
+
+padding-top:38px;
+
+gap:30px;
+
+}
+
+.quick-info{
+grid-template-columns:1fr;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.benefits{
+grid-template-columns:1fr;
+}
+
+.rules-grid{
+grid-template-columns:1fr;
+}
+
+.observation-box{
+
+grid-template-columns:1fr;
+
+padding:27px;
+
+}
+
+}
+
+
+/* =========================================================
+MOBILE
+========================================================= */
+
+@media(max-width:600px){
+
+section{
+
+padding:
+58px 15px;
+
+}
+
+.hero{
+
+padding:
+32px 15px
+32px;
+
+}
+
+.hero h1{
+
+font-size:39px;
+
+letter-spacing:-1.7px;
+
+}
+
+.hero-description{
+
+font-size:16px;
+
+}
+
+.hero-actions{
+
+display:grid;
+
+grid-template-columns:1fr;
+
+}
+
+.btn{
+width:100%;
+}
+
+.hero-photo img{
+border-radius:22px;
+}
+
+.photo-label{
+
+left:10px;
+
+bottom:10px;
+
+}
+
+.section-heading{
+margin-bottom:29px;
+}
+
+.section-heading h2{
+font-size:31px;
+}
+
+.rules-box{
+
+padding:
+21px 14px;
+
+border-radius:22px;
+
+}
+
+.youtube-player{
+
+width:100%;
+
+max-width:none;
+
+aspect-ratio:9 / 16;
+
+border-radius:21px;
+
+}
+
+.big-play{
+
+width:88px;
+
+height:88px;
+
+}
+
+.big-play span{
+font-size:36px;
+}
+
+.video-bottom{
+
+padding:
+60px 13px
+14px;
+
+}
+
+.video-bottom strong{
+font-size:15px;
+}
+
+.video-bottom small{
+font-size:12px;
+}
+
+.observation-video{
+
+width:
+min(100%,360px);
+
+}
+
+.quiz{
+
+padding:
+21px 15px;
+
+}
+
+.daily-banner{
+
+padding:
+18px;
+
+border-radius:18px;
+
+}
+
+.daily-banner h3{
+
+font-size:21px;
+
+}
+
+.option{
+
+min-height:
+48px;
+
+align-items:
+center;
+
+padding:
+12px 10px;
+
+}
+
+.option.correct-option::after,
+.option.wrong-answer::after{
+
+font-size:11px;
+
+padding:
+4px 5px;
+
+}
+
+.quiz-feedback{
+font-size:13px;
+}
+
+.cta{
+
+margin:
+5px 15px
+45px;
+
+padding:
+31px 18px;
+
+}
+
+.cta h2{
+font-size:24px;
+}
+
+}
+
+
+/* =========================================================
+SMALL PHONE
+========================================================= */
+
+@media(max-width:380px){
+
+.logo{
+font-size:14px;
+}
+
+.logo-mark{
+
+width:37px;
+
+height:37px;
+
+font-size:18px;
+
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.big-play{
+
+width:76px;
+
+height:76px;
+
+}
+
+.big-play span{
+font-size:30px;
+}
+
+}
+
+
+/* ===== MOBILE UPGRADE ===== */
+section[id]{scroll-margin-top:70px}
+.video-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;max-width:1000px;margin:auto}
+.video-list .video-learning{width:100%;max-width:400px}
+.video-list h3{color:var(--green-dark);font-size:17px}
+.video-list p{color:var(--muted);font-size:14px}
+.video-list .video-info{margin-top:10px}
+.nav-links a,.retake-button{min-height:44px}
+.option input{width:20px;height:20px;flex-shrink:0}
+.option{align-items:center;min-height:52px}
+.option span{flex:1;min-width:0}
+@media(max-width:850px){.nav-links{max-height:calc(100vh - 64px);overflow-y:auto}.nav-links a{font-size:16px}}
+@media(max-width:600px){
+.hero-description{font-size:16px}
+.option{flex-wrap:wrap}
+.option.correct-option::after,.option.wrong-answer::after{font-size:11px;margin-left:29px}
+}
+:root{--sky:#62B5E5;--slate:#333F48;--orange-btn:#FA4616}
+
+/* ===== OSTROM BRAND COLOURS ===== */
+:root{--brand-slate:#333F48;--brand-sky:#62B5E5;--brand-grey:#C8C9C7;--brand-orange:#FA4616}
+.btn-primary{background:var(--brand-orange)!important;color:#fff!important;border-color:var(--brand-orange)!important}
+.btn-primary:hover{background:#D93A0F!important;border-color:#D93A0F!important}
+.logo-mark{background:#fff!important;border:2px solid var(--brand-sky);overflow:hidden;padding:2px}
+.logo-mark img{width:100%;height:100%;object-fit:contain;display:block}
+.logo.has-logo .logo-mark{width:auto;min-width:42px;max-width:120px}
+.footer-logo img{height:40px;width:auto;vertical-align:middle;margin-right:8px;background:#fff;border-radius:8px;padding:3px}
+
+/* ===== CERTIFICATE ===== */
+.cert-box{margin-top:22px;padding:18px;border-radius:18px;background:#fff;border:2px solid var(--brand-sky);text-align:center;color:#27323a}
+.cert-box h3{font-size:19px;margin-bottom:6px;color:#27323a}
+.cert-box p{font-size:15px;margin-bottom:12px;color:#5f6b75}
+.cert-box input{width:100%;max-width:420px;min-height:48px;padding:10px 14px;border:2px solid #C8C9C7;border-radius:12px;font-size:17px;text-align:center;font-family:inherit;color:#1f2a32}
+.cert-box input:focus{outline:none;border-color:var(--brand-sky)}
+.cert-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.cert-actions button{min-height:48px;padding:10px 22px;border:0;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;color:#fff;background:var(--brand-orange)}
+.cert-actions button.alt{background:#333F48}
+#certCanvas{display:none;width:100%;height:auto;margin-top:16px;border-radius:10px;box-shadow:0 8px 24px rgba(29,37,43,.2)}
+
+/* ===== VIDEOS: SUNOD-SUNOD NA LISTAHAN (MOBILE FIRST) ===== */
+#video{max-width:760px}
+.vstack{display:flex;flex-direction:column;gap:22px}
+.vcard{background:#fff;border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(29,37,43,.07)}
+.vplayer{position:relative;width:100%;aspect-ratio:16/9;margin:0 auto;background:#0f1316;overflow:hidden}
+.vplayer.vertical{aspect-ratio:9/16;width:min(100%,calc(78vh*9/16));width:min(100%,calc(78svh*9/16))}
+.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000;z-index:1}
+.vplayer:fullscreen{width:100%!important;height:100%;aspect-ratio:auto}
+.vplayer:-webkit-full-screen{width:100%!important;height:100%;aspect-ratio:auto}
+.vplayer.loading::before{content:"";position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border:3px solid rgba(255,255,255,.25);border-top-color:var(--sky);border-radius:50%;animation:vspin .8s linear infinite;z-index:0}
+@keyframes vspin{to{transform:rotate(360deg)}}
+.vposter{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(160deg,#333F48,#1d252b)}
+.vposter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:vcover .35s ease both;transition:transform .5s ease}
+.vposter::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,37,43,.10) 0%,rgba(29,37,43,0) 40%,rgba(29,37,43,.55) 100%);pointer-events:none}
+@keyframes vcover{from{opacity:0}to{opacity:1}}
+@media(hover:hover){.vposter:hover img{transform:scale(1.04)}.vposter:hover .vplay{transform:scale(1.08)}}
+.vposter:focus-visible{outline:3px solid var(--sky);outline-offset:-3px}
+.vplay{z-index:1;transition:transform .2s ease}
+.vlabel{position:absolute;z-index:1;left:12px;bottom:12px;padding:5px 11px;border-radius:100px;background:rgba(255,255,255,.94);color:#27323a;font-size:12px;font-weight:800;line-height:1.2;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.vplay{position:relative;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;padding-left:4px;font-size:22px;line-height:1;background:var(--orange-btn);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.vposter:active .vplay{transform:scale(.94)}
+.vbody{padding:14px 16px 16px}
+.vtop{display:flex;align-items:center;gap:10px}
+.vnum{flex:0 0 auto;min-width:28px;height:28px;padding:0 8px;display:grid;place-items:center;border-radius:100px;background:var(--slate);color:#fff;font-size:13px;font-weight:800}
+.vbody h3{color:var(--green-dark);font-size:17px;line-height:1.3;text-align:left}
+.vdesc{margin-top:8px;color:var(--muted);font-size:14.5px}
+.vactions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.vbtn{min-height:44px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:100px;background:#e9eef2;color:var(--slate);font-family:inherit;font-size:14px;font-weight:700;line-height:1;white-space:nowrap;text-decoration:none;cursor:pointer}
+.vbtn:active{transform:scale(.97)}
+@media(max-width:560px){
+#video{padding-left:14px;padding-right:14px}
+.vcard{border-radius:16px}
+.vbtn{flex:1 1 calc(50% - 4px)}
+.vplay{width:50px;height:50px;font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.vplayer.loading::before{animation:none}.vposter img{animation:none;transition:none}}
+/* Buong-screen na viewer para sa phone: malaki ang espasyo kaya tama ang player ng Drive */
+.vviewer{position:fixed;left:0;top:0;width:100%;height:100vh;height:100dvh;z-index:10001;background:#000;display:none}
+.vviewer.open{display:block}
+.vframe{position:absolute;inset:0}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
+.vframe.loading::before{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid rgba(255,255,255,.25);border-top-color:var(--sky);border-radius:50%;animation:vspin .8s linear infinite}
+.vclose{position:absolute;z-index:3;top:calc(10px + env(safe-area-inset-top,0px));left:calc(10px + env(safe-area-inset-left,0px));width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+.vclose:active{transform:scale(.94)}
+/* Vertical / Pahalang toggle */
+.vshape{position:absolute;z-index:3;top:calc(10px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));min-height:44px;padding:0 16px;border:0;border-radius:100px;background:rgba(0,0,0,.6);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.vshape:active{transform:scale(.95)}
+.vinner{position:absolute;inset:0}
+.vbtn.vshape-card{background:var(--brand-sky);color:#10212b}
+/* Horizontal: kung nakatayo ang phone, iikot ang player nang 90 degrees para pahalang */
+@media(orientation:portrait){
+.vviewer.land .vinner{inset:auto;top:0;left:0;width:100vh;width:100dvh;height:100vw;height:100dvw;transform-origin:top left;transform:translateX(100vw) rotate(90deg);transform:translateX(100dvw) rotate(90deg)}
+}
+
+/* ===== FGRM ===== */
+#fgrm .fgrm-box{max-width:820px;margin:auto;background:var(--white);border:1px solid var(--border);border-radius:22px;padding:30px;box-shadow:0 12px 34px rgba(51,63,72,.08)}
+.fgrm-types{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+.fgrm-type{position:relative}
+.fgrm-type input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+.fgrm-type span{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 6px;border:2px solid var(--border);border-radius:15px;background:var(--green-soft);font-weight:800;font-size:13.5px;text-align:center;color:var(--text);transition:.2s}
+.fgrm-type span b{font-size:24px;line-height:1}
+.fgrm-type input:checked+span{border-color:var(--sky);background:var(--green-light);box-shadow:0 0 0 3px rgba(98,181,229,.25)}
+.fgrm-type input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.fgrm-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrm-field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.fgrm-field.full{grid-column:1/-1}
+.fgrm-field label{font-weight:800;font-size:14px;color:var(--green-dark)}
+.fgrm-field label small{font-weight:600;color:var(--muted)}
+.fgrm-field input[type=text],.fgrm-field select,.fgrm-field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;font:inherit;font-size:15px;color:var(--text);background:#fff;transition:.2s}
+.fgrm-field textarea{min-height:140px;resize:vertical}
+.fgrm-field input:focus,.fgrm-field select:focus,.fgrm-field textarea:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(98,181,229,.25)}
+.fgrm-count{align-self:flex-end;font-size:12px;color:var(--muted)}
+.fgrm-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin-bottom:14px;cursor:pointer}
+.fgrm-check input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--slate)}
+.fgrm-note{background:var(--green-light);border-left:4px solid var(--sky);padding:12px 14px;border-radius:10px;font-size:13.5px;color:var(--green-dark);margin-bottom:18px}
+.fgrm-submit{width:100%;border:0;cursor:pointer;font-family:inherit}
+.fgrm-submit:disabled{opacity:.6;cursor:wait}
+.fgrm-status{margin-top:14px;padding:12px 14px;border-radius:12px;font-size:14px;font-weight:700;display:none}
+.fgrm-status.err{display:block;background:var(--red-light);color:#a02030}
+.fgrm-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fgrm-done{text-align:center;padding:18px 6px;display:none}
+.fgrm-done .ok{font-size:54px}
+.fgrm-done h3{margin:8px 0;font-size:24px;color:var(--green-dark)}
+.fgrm-ref{display:inline-block;margin:12px 0;padding:10px 18px;border-radius:12px;background:var(--green-light);font-weight:900;letter-spacing:.5px;color:var(--green-dark);font-size:18px}
+@media(max-width:640px){#fgrm .fgrm-box{padding:20px 16px}.fgrm-types{grid-template-columns:1fr 1fr}.fgrm-grid{grid-template-columns:1fr;gap:0}}
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ======================================================
+HEADER
+====================================================== -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<div class="logo-mark">
+🌱
+</div>
+
+<span>
+Ostrom Climate Solution• AWD
+</span>
+
+</div>
+
+
+<button
+class="menu-btn"
+onclick="toggleMenu()">
+
+☰
+
+</button>
+
+
+<ul
+class="nav-links"
+id="navLinks">
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#awd">AWD</a>
+</li>
+
+<li>
+<a href="#guide">Guide</a>
+</li>
+
+<li>
+<a href="#video">Video</a>
+</li>
+
+<li>
+<a href="#observation">
+Observation Well
+</a>
+</li>
+
+<li>
+<a href="#quiz">Quiz</a>
+</li>
+
+<li>
+<a href="#fgrm">FGRM</a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<!-- ======================================================
+HOME
+====================================================== -->
+
+<main id="home">
+
+
+<section class="hero">
+
+<div>
+
+<div class="badge">
+🌾 Farmer Learning Resource
+</div>
+
+
+<h1>
+
+Matutong Mag-manage
+ng Tubig gamit ang
+
+<span>
+AWD
+</span>
+
+</h1>
+
+
+<p class="hero-description">
+
+Isang simple, visual at mobile-friendly
+learning resource tungkol sa
+<b>Alternate Wetting and Drying Technology</b>
+para sa mga rice farmer.
+
+</p>
+
+
+<div class="hero-actions">
+
+<a
+href="#video"
+class="btn btn-primary">
+
+▶ Panoorin ang AWD Video
+
+</a>
+
+
+<a
+href="#awd"
+class="btn btn-secondary">
+
+📖 Matuto Tungkol sa AWD
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-photo reveal">
+
+<img
+src="https://i.ibb.co/QFGYwNVj/IMG-8672.jpg"
+alt="Actual rice field">
+
+<div class="photo-label">
+🌾 Actual Rice Field
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+QUICK INFO
+====================================================== -->
+
+<div class="quick-info">
+
+
+<div class="quick-card">
+
+<div class="quick-icon">
+💧
+</div>
+
+<div>
+
+<strong>
+Water Management
+</strong>
+
+<span>
+Pagtitipid ng tubig irigasyon
+</span>
+
+</div>
+
+</div>
+
+
+<div class="quick-card">
+
+<div class="quick-icon">
+🌾
+</div>
+
+<div>
+
+<strong>
+Para sa Palayan
+</strong>
+
+<span>
+Observation Well bilang gabay
+</span>
+
+</div>
+
+</div>
+
+
+<div class="quick-card">
+
+<div class="quick-icon">
+📱
+</div>
+
+<div>
+
+<strong>
+Mobile Friendly
+</strong>
+
+<span>
+Madaling gamitin sa cellphone
+</span>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- ======================================================
+AWD
+====================================================== -->
+
+<section id="awd">
+
+<div class="section-heading">
+
+<span class="section-label">
+AWD Basics
+</span>
+
+<h2>
+Ano ang AWD?
+</h2>
+
+<p>
+
+Teknolohiya sa pagtitipid ng tubig
+irigasyon gamit ang Observation Well
+bilang gabay.
+
+</p>
+
+</div>
+
+
+<div class="cards">
+
+
+<div class="card reveal">
+
+<div class="card-icon">
+💧
+</div>
+
+<h3>
+Pagtitipid ng Tubig
+</h3>
+
+<p>
+
+Ang AWD ay teknolohiya sa pagtitipid
+ng tubig irigasyon gamit ang
+Observation Well bilang gabay
+upang malaman kung kailan ang tamang
+panahon at gaano ang dami ng ipapatubig.
+
+</p>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="card-icon">
+🌾
+</div>
+
+<h3>
+25–30% Water Saving
+</h3>
+
+<p>
+
+Makakatipid ng
+<b>25–30% tubig irigasyon</b>
+nang hindi bumababa o apektado ang ani.
+
+</p>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="card-icon">
+🌍
+</div>
+
+<h3>
+Maka-kalikasan
+</h3>
+
+<p>
+
+Nababawasan ang ibinubugang
+mapanirang hangin o greenhouse gas
+mula sa palayang palaging may tubig.
+
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+BENEFITS
+====================================================== -->
+
+<section>
+
+<div class="section-heading">
+
+<span class="section-label">
+Mga Benepisyo
+</span>
+
+<h2>
+Bakit Mahalaga ang AWD?
+</h2>
+
+</div>
+
+
+<div class="benefits">
+
+
+<div class="benefit reveal">
+
+<div class="benefit-icon">
+💧
+</div>
+
+<div>
+
+<h3>
+25–30% Pagtitipid sa Tubig
+</h3>
+
+<p>
+
+Makakatipid ng 25–30% tubig
+irigasyon nang hindi bumababa
+o apektado ang ani.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="benefit reveal">
+
+<div class="benefit-icon">
+🌾
+</div>
+
+<div>
+
+<h3>
+Mas Malawak na Mapapatubigan
+</h3>
+
+<p>
+
+Mapapalawak ang mapapatubigan
+sa isang patubigan.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="benefit reveal">
+
+<div class="benefit-icon">
+🐛
+</div>
+
+<div>
+
+<h3>
+Sakit at Peste
+</h3>
+
+<p>
+
+Makakatulong sa pagsugpo ng ilang
+sakit at peste sa pagpapalayan.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="benefit reveal">
+
+<div class="benefit-icon">
+🌍
+</div>
+
+<div>
+
+<h3>
+Greenhouse Gas
+</h3>
+
+<p>
+
+Nababawasan ang ibinubugang
+greenhouse gas mula sa palayang
+palaging may tubig.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="benefit reveal">
+
+<div class="benefit-icon">
+🤝
+</div>
+
+<div>
+
+<h3>
+Mas Maayos na Patubigan
+</h3>
+
+<p>
+
+Maiiwasan o mababawasan ang
+hindi pagkakaunawaan ng mga
+samahang nagpapatubig.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+AWD GUIDE
+====================================================== -->
+
+<section id="guide">
+
+<div class="rules-box">
+
+
+<div class="rules-title">
+
+<span class="section-label">
+AWD Field Guide
+</span>
+
+<h2>
+Mga Dapat Tandaan
+</h2>
+
+<p>
+Simpleng gabay para sa pagsasagawa ng AWD.
+</p>
+
+</div>
+
+
+<div class="rules-grid">
+
+
+<div class="rule reveal">
+
+<div class="rule-number">1</div>
+
+<div>
+
+<h3>
+Simulan ang AWD
+</h3>
+
+<p>
+
+Simulan ang AWD
+<b>20 araw pagkatapos ng
+lipat-tanim o sabog-tanim.</b>
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">2</div>
+
+<div>
+
+<h3>
+Taas ng Tubig
+</h3>
+
+<p>
+
+Tag-araw man o tag-ulan,
+magpatubig hanggang
+<b>5 sm lamang</b> mula sa
+ibabaw ng lupa.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">3</div>
+
+<div>
+
+<h3>
+Obserbahan ang Well
+</h3>
+
+<p>
+
+Bisitahin ang Observation Well
+isang araw bago magpatubig,
+at tatlo o apat na araw
+matapos magpatubig.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">4</div>
+
+<div>
+
+<h3>
+Kailan Magpatubig?
+</h3>
+
+<p>
+
+Magpatubig lamang kung
+<b>walang nakikitang tubig
+sa Observation Well.</b>
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">5</div>
+
+<div>
+
+<h3>
+Bago Mag-abono
+</h3>
+
+<p>
+
+Magpatubig ng
+<b>5 sm na lalim ng tubig</b>
+isang araw bago mag-abono.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">6</div>
+
+<div>
+
+<h3>
+Pagkatapos Mag-abono
+</h3>
+
+<p>
+
+Siguraduhing may tubig na
+<b>3–5 sm</b> ang pinitak
+sa loob ng 7 araw makalipas
+ang pag-aabono.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">7</div>
+
+<div>
+
+<h3>
+Pamumulaklak
+</h3>
+
+<p>
+
+Sa panahon ng pamumulaklak,
+panatilihin ang
+<b>5 sm na taas ng tubig</b>
+upang maiwasan ang tulyapis
+o kalog na butil.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="rule reveal">
+
+<div class="rule-number">8</div>
+
+<div>
+
+<h3>
+Huling Patubig
+</h3>
+
+<p>
+
+<b>7 araw bago umani</b>
+para sa lupang buhaghag o galas
+at <b>10–14 araw</b>
+para sa lupang lagkitin.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+VIDEO
+====================================================== -->
+
+<section id="video">
+
+<div class="section-heading">
+
+<span class="section-label">
+Watch & Learn
+</span>
+
+<h2>
+Mga Learning Video
+</h2>
+
+<p>
+
+Panoorin ang mga video tungkol sa AWD at sa proyekto.
+
+</p>
+
+</div>
+
+
+<div class="vstack" id="vstack"></div>
+
+</section>
+
+
+
+<!-- ======================================================
+TIMELINE
+====================================================== -->
+
+<section>
+
+<div class="section-heading">
+
+<span class="section-label">
+Step-by-Step
+</span>
+
+<h2>
+Simpleng AWD Timeline
+</h2>
+
+<p>
+Visual guide para madaling tandaan.
+</p>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+1
+</div>
+
+<div class="timeline-content">
+
+<h3>
+20 Araw Pagkatapos ng Pagtatanim
+</h3>
+
+<p>
+
+Simulan ang AWD 20 araw pagkatapos
+ng lipat-tanim o sabog-tanim.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+2
+</div>
+
+<div class="timeline-content">
+
+<h3>
+Observation Well
+</h3>
+
+<p>
+
+Bisitahin isang araw bago
+magpatubig at 3–4 araw matapos
+magpatubig.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+3
+</div>
+
+<div class="timeline-content">
+
+<h3>
+Magpatubig Kapag Walang Tubig
+</h3>
+
+<p>
+
+Magpatubig lamang kung walang
+nakikitang tubig sa Observation Well.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+4
+</div>
+
+<div class="timeline-content">
+
+<h3>
+Panatilihin ang 5 sm
+</h3>
+
+<p>
+
+Tag-araw man o tag-ulan,
+magpatubig hanggang 5 sm lamang.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+5
+</div>
+
+<div class="timeline-content">
+
+<h3>
+Pamumulaklak
+</h3>
+
+<p>
+
+Panatilihin ang 5 sm na taas
+ng tubig sa panahon ng pamumulaklak.
+
+</p>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item reveal">
+
+<div class="timeline-icon">
+6
+</div>
+
+<div class="timeline-content">
+
+<h3>
+Huling Patubig
+</h3>
+
+<p>
+
+7 araw bago umani para sa lupang
+buhaghag o galas at 10–14 araw
+para sa lupang lagkitin.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+OBSERVATION WELL
+====================================================== -->
+
+<section id="observation">
+
+<div class="observation-box">
+
+
+<div class="observation-content">
+
+
+<span class="section-label">
+Field Monitoring
+</span>
+
+
+<h2>
+Observation Well
+</h2>
+
+
+<p>
+
+Ang Observation Well ang ginagamit
+bilang gabay upang malaman kung kailan
+at gaano karaming tubig ang kailangan
+sa palayan.
+
+</p>
+
+
+<ul class="check-list">
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+Pumili ng pinitak na kumakatawan
+sa kabuuan ng bukid.
+
+</span>
+
+</li>
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+I-pwesto ang Observation Well
+nang hindi hihigit sa
+<b>1 metro mula sa pilapil.</b>
+
+</span>
+
+</li>
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+Patayong ibaon habang iniikot
+ang OW sa lupa at tanggalin
+ang putik sa loob.
+
+</span>
+
+</li>
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+Isagawa ito
+<b>1–2 linggo matapos
+maglipat-tanim.</b>
+
+</span>
+
+</li>
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+Ibaon ang OW hanggang umabot
+sa markang <b>WS kapag tag-ulan</b>
+at <b>DS kapag tag-araw.</b>
+
+</span>
+
+</li>
+
+
+<li>
+
+<span class="check">✓</span>
+
+<span>
+
+Ayusin ang Observation Well
+nang patayo at siguraduhing
+pantay sa lupa ang mga marka.
+
+</span>
+
+</li>
+
+
+</ul>
+
+
+<div class="note-box">
+
+<b>💡 Tandaan:</b>
+
+Gamitin ang Observation Well bilang
+gabay sa pagdedesisyon kung kailan
+kailangan ang susunod na patubig.
+
+</div>
+
+
+</div>
+
+
+<div class="observation-video">
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+DAILY QUIZ
+====================================================== -->
+
+<section id="quiz">
+
+<div class="section-heading">
+
+<span class="section-label">
+Daily Learning Challenge
+</span>
+
+<h2>
+AWD Question of the Day
+</h2>
+
+<p>
+
+Bawat araw ay may bagong set ng
+10 AWD questions.
+
+</p>
+
+</div>
+
+
+<div class="quiz-wrapper">
+
+
+<!-- DAILY BANNER -->
+
+<div class="daily-banner">
+
+<div class="daily-top">
+
+<div class="daily-label">
+🌾 DAILY AWD QUIZ
+</div>
+
+<div
+class="daily-date"
+id="quizDate">
+
+</div>
+
+</div>
+
+
+<h3>
+10 Questions Today
+</h3>
+
+
+<p id="quizSetInfo">
+
+Bagong questionnaire araw-araw.
+
+</p>
+
+
+<div class="quiz-progress">
+
+<div
+class="quiz-progress-bar"
+id="quizProgress">
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- QUIZ CONTAINER -->
+
+<div
+class="quiz"
+id="quizContainer">
+
+<!-- QUESTIONS ARE GENERATED BY JAVASCRIPT -->
+
+</div>
+
+
+<div
+id="quizResult"
+class="quiz-result">
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+CTA
+====================================================== -->
+
+<div class="cta">
+
+<h2>
+🌾 Matuto. Mag-obserba. Magpatubig nang Tama.
+</h2>
+
+<p>
+
+Gamitin ang AWD learning resource bilang
+gabay sa inyong training at field activities.
+
+</p>
+
+</div>
+
+
+
+<!-- ======================================================
+FGRM - FEEDBACK AND GRIEVANCE REDRESS MECHANISM
+====================================================== -->
+
+<section id="fgrm">
+
+<div class="section-heading">
+
+<span class="section-label">
+FGRM
+</span>
+
+<h2>
+Feedback and Grievance Redress Mechanism
+</h2>
+
+<p>
+May tanong, problema, reklamo o suhestiyon?
+Ipadala dito at direktang makakarating sa aming team.
+</p>
+
+</div>
+
+<div class="fgrm-box">
+
+<form id="fgrmForm" novalidate>
+
+<div class="fgrm-types" role="radiogroup" aria-label="Uri ng mensahe">
+<label class="fgrm-type"><input type="radio" name="type" value="Feedback" checked><span><b>💬</b>Feedback</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Problema"><span><b>⚠️</b>Problema</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Reklamo / Grievance"><span><b>📢</b>Reklamo</span></label>
+<label class="fgrm-type"><input type="radio" name="type" value="Suhestiyon"><span><b>💡</b>Suhestiyon</span></label>
+</div>
+
+<label class="fgrm-check">
+<input type="checkbox" id="fgrmAnon">
+<span><strong>Gusto kong manatiling anonymous.</strong> Hindi ko ilalagay ang pangalan at contact ko.</span>
+</label>
+
+<div class="fgrm-grid" id="fgrmIdentity">
+<div class="fgrm-field">
+<label for="fgrmName">Pangalan <small>(opsyonal)</small></label>
+<input type="text" id="fgrmName" autocomplete="name" maxlength="80">
+</div>
+<div class="fgrm-field">
+<label for="fgrmContact">Cellphone o Email <small>(para masagot ka namin)</small></label>
+<input type="text" id="fgrmContact" autocomplete="off" maxlength="80">
+</div>
+</div>
+
+<div class="fgrm-grid">
+<div class="fgrm-field">
+<label for="fgrmPlace">Barangay / Lugar <small>(opsyonal)</small></label>
+<input type="text" id="fgrmPlace" maxlength="100">
+</div>
+<div class="fgrm-field">
+<label for="fgrmTopic">Paksa</label>
+<select id="fgrmTopic">
+<option>AWD practice / Observation well</option>
+<option>Training o Seminar</option>
+<option>Bayad / Insentibo</option>
+<option>Asal ng staff</option>
+<option>Problema sa portal na ito</option>
+<option>Iba pa</option>
+</select>
+</div>
+</div>
+
+<div class="fgrm-field">
+<label for="fgrmMsg">Mensahe</label>
+<textarea id="fgrmMsg" maxlength="2000" placeholder="Ikuwento ang nangyari o ang suhestiyon mo. Kung puwede, isama ang petsa at lugar."></textarea>
+<span class="fgrm-count" id="fgrmCount">0 / 2000</span>
+</div>
+
+<div class="fgrm-hp" aria-hidden="true"><label>Huwag punan<input type="text" id="fgrmHp" tabindex="-1" autocomplete="off"></label></div>
+
+<div class="fgrm-note">
+🔒 Kumpidensyal ang iyong ipapadala at gagamitin lamang para tugunan ang iyong concern.
+</div>
+
+<button type="submit" class="btn btn-primary fgrm-submit" id="fgrmBtn">Ipadala</button>
+
+<div class="fgrm-status" id="fgrmStatus" role="alert"></div>
+
+</form>
+
+<div class="fgrm-done" id="fgrmDone" tabindex="-1">
+<div class="ok">✅</div>
+<h3>Salamat! Natanggap na namin ang mensahe mo.</h3>
+<div>Reference number mo:</div>
+<div class="fgrm-ref" id="fgrmRef"></div>
+<p style="color:var(--muted);font-size:14px">I-screenshot o isulat ito kung sakaling mag-follow up ka.</p>
+<button type="button" class="btn btn-secondary" id="fgrmAgain" style="border:0;cursor:pointer;font-family:inherit">Magpadala ng bago</button>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ======================================================
+FOOTER
+====================================================== -->
+
+<footer>
+
+<div class="footer">
+
+<div class="footer-logo">
+🌱 Ostrom Climate • AWD
+</div>
+
+<p>
+Alternate Wetting and Drying
+Farmer Learning Resource
+</p>
+
+
+<div class="footer-disclaimer">
+
+COPYRIGHT DISCLAIMER:
+Reproduction, distribution, or any other
+unauthorized use of the content of this material
+without any written consent of the
+Ostrom Climate Solutions, Inc. is not allowed.
+
+</div>
+
+
+<div class="footer-bottom">
+
+© 2026 Ostrom Climate Project
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<script>
+/* LOGO: ilagay ang logo file (hal. logo.png) sa parehong folder ng Index.html.
+   Palitan ang pangalan dito kung iba ang file name. */
+const LOGO_SRC = "https://user78085.na.imgto.link/public/20261218/6df20cd405bc1fc43b9a4db0-ostrom-climate-solutions-inc-logo.avif";
+(function(){
+  const img = new Image();
+  img.alt = "Ostrom Climate logo";
+  img.onload = function(){
+    const mark = document.querySelector(".logo-mark");
+    if(mark){ mark.textContent = ""; mark.appendChild(img); document.querySelector(".logo").classList.add("has-logo"); }
+    const fl = document.querySelector(".footer-logo");
+    if(fl){ const c = img.cloneNode(); fl.textContent = " Ostrom Climate \u2022 AWD"; fl.prepend(c); }
+  };
+  img.src = LOGO_SRC;
+})();
+</script>
+
+<script>
+/* =========================================================
+   MGA VIDEO: DITO MAGDAGDAG
+   Kopyahin ang isang { ... }, idagdag sa listahan, at palitan
+   ang title, description at link (Google Drive, YouTube o SharePoint).
+   Huwag kalimutan ang kuwit (,) sa pagitan ng bawat video.
+   COVER PHOTO: kusang kinukuha mula sa YouTube/Drive. Kung gusto mo ng sarili mong
+   larawan, idagdag ang  cover: "images/pangalan.jpg"  (o link ng larawan).
+   Opsyonal din: duration: "3:45"  para may label sa cover.
+========================================================= */
+const VIDEOS = [
+  {
+    title: "Alternate Wetting and Drying",
+    description: "Paano ginagamit ang AWD at Observation Well sa palayan.",
+    link: "https://youtu.be/QGWN9S6DUdw"
+  },
+  {
+    title: "Carbon Farm",
+    link: "https://youtu.be/NTmSmuyufHs"
+  },
+  {
+    title: "GHG Sampling",
+    link: "https://youtu.be/8AVSkqXDSCo"
+  },
+  {
+    title: "Ostrom Company",
+    link: "https://youtu.be/pR2E5f6NXS8"
+  },
+  {
+    title: "Proyekto ng Ostrom",
+    link: "https://youtu.be/lAGuvDPuHlY"
+  },
+  {
+    title: "Paano sumali sa proyekto video",
+    link: "https://youtu.be/Kjwm-AjtRGI"
+  }
+];
+
+/* Video sa tabi ng Observation Well. Ilagay ang link sa loob ng "". */
+const OBSERVATION_VIDEO = "";
+
+function embedUrl(link){
+  let m = link.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+  if(m) return "https://drive.google.com/file/d/" + m[1] + "/preview";
+  m = link.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/);
+  if(m) return "https://www.youtube.com/embed/" + m[1];
+  return link;
+}
+
+function makeFrame(link, title){
+  const f = document.createElement("iframe");
+  f.src = embedUrl(link);
+  f.title = title;
+  f.loading = "lazy";
+  f.allow = "autoplay; fullscreen; encrypted-media; picture-in-picture";
+  f.allowFullscreen = true;
+  return f;
+}
+
+const $=id=>document.getElementById(id);
+const driveId=l=>(l.match(/drive\.google\.com\/file\/d\/([\w-]+)/)||[])[1];
+const isShare=l=>l.includes("sharepoint.com")&&!l.includes("embed.aspx");
+const stack=$("vstack");
+const cards=[];
+const ytId=l=>(l.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/)||[])[1];
+/* Cover photo: 1) sariling "cover" mo, 2) Google Drive, 3) YouTube. Sunod-sunod ang fallback. */
+function thumbUrls(v){
+  if(v.cover)return [v.cover];
+  const d=driveId(v.link);
+  if(d)return ["https://drive.google.com/thumbnail?id="+d+"&sz=w640"];
+  const y=ytId(v.link);
+  if(y)return ["https://i.ytimg.com/vi/"+y+"/maxresdefault.jpg","https://i.ytimg.com/vi/"+y+"/hqdefault.jpg"];
+  return [];
+}
+function thumbUrl(v){return thumbUrls(v)[0]||""}
+function shapeOf(v){
+  return v.ratio==="vertical"||v.ratio==="wide"?v.ratio:(v._shape||"wide");
+}
+let current=null;
+
+function showPoster(c){
+  const v=c.v,box=c.box;
+  box.innerHTML="";box.classList.remove("loading");
+  const b=document.createElement("button");b.type="button";b.className="vposter";
+  b.setAttribute("aria-label","Panoorin: "+v.title);
+  const urls=thumbUrls(v);
+  const tryCover=i=>{
+    if(i>=urls.length)return;
+    const im=new Image();im.alt="";im.decoding="async";im.referrerPolicy="no-referrer";
+    /* maxresdefault na wala ay 120px na placeholder lang: lumipat sa susunod */
+    im.onload=()=>{if(im.naturalWidth<=120&&i<urls.length-1){tryCover(i+1);return}b.prepend(im)};
+    im.onerror=()=>tryCover(i+1);
+    im.src=urls[i];
+  };
+  tryCover(0);
+  b.insertAdjacentHTML("beforeend",'<span class="vplay">\u25B6</span>');
+  if(v.duration){const lb=document.createElement("span");lb.className="vlabel";lb.textContent=v.duration;b.appendChild(lb)}
+  b.onclick=()=>play(c);
+  box.appendChild(b);
+}
+const phoneMQ=window.matchMedia("(max-width:850px),(pointer:coarse)");
+const viewer=document.createElement("div");
+viewer.className="vviewer";viewer.setAttribute("role","dialog");viewer.setAttribute("aria-label","Video player");
+viewer.innerHTML='<div class="vinner"><div class="vframe"></div><button type="button" class="vclose" aria-label="Isara ang video">\u2715</button><button type="button" class="vshape" aria-label="Horizontal o nakatayong view"></button></div>';
+document.body.appendChild(viewer);
+const vframe=viewer.querySelector(".vframe");
+const vshapeBtn=viewer.querySelector(".vshape");
+let landscape=false;
+function syncViewerShape(){
+  viewer.classList.toggle("land",landscape);
+  vshapeBtn.textContent=landscape?"\u25AF Nakatayo":"\u21BB Horizontal";
+}
+function setLandscape(on){
+  landscape=on;syncViewerShape();
+  if(on){
+    /* subukang i-lock ang phone sa landscape; kung hindi suportado, iikot ng CSS ang player */
+    const go=viewer.requestFullscreen||viewer.webkitRequestFullscreen;
+    const lock=()=>{try{screen.orientation&&screen.orientation.lock&&screen.orientation.lock("landscape").catch(()=>{})}catch(e){}};
+    try{const r=go&&go.call(viewer);if(r&&r.then)r.then(lock).catch(()=>{});else lock()}catch(e){lock()}
+  }else{
+    try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock()}catch(e){}
+    if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+  }
+}
+vshapeBtn.onclick=()=>setLandscape(!landscape);
+function openViewer(c,land){
+  const v=c.v;
+  current=c;landscape=!!land;syncViewerShape();
+  if(land)setLandscape(true);
+  vframe.innerHTML="";
+  const f=makeFrame(v.link,v.title);
+  f.loading="eager";
+  vframe.classList.add("loading");
+  f.addEventListener("load",()=>vframe.classList.remove("loading"));
+  vframe.appendChild(f);
+  if(!viewer.classList.contains("open")){
+    viewer.classList.add("open");
+    document.documentElement.style.overflow="hidden";
+    history.pushState({vv:1},"");
+  }
+}
+function closeViewer(fromPop){
+  if(!viewer.classList.contains("open"))return;
+  viewer.classList.remove("open");
+  current=null;
+  if(landscape)setLandscape(false);
+  landscape=false;viewer.classList.remove("land");
+  vframe.innerHTML="";vframe.classList.remove("loading");
+  document.documentElement.style.overflow="";
+  if(!fromPop&&history.state&&history.state.vv)history.back();
+}
+viewer.querySelector(".vclose").onclick=()=>closeViewer();
+window.addEventListener("popstate",()=>closeViewer(true));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeViewer()});
+function play(c){
+  const v=c.v;
+  if(isShare(v.link)){window.open(v.link,"_blank","noopener");return}
+  if(phoneMQ.matches){openViewer(c);return}
+  /* isa lang ang tumutugtog: ibalik sa poster ang iba para makatipid sa data */
+  cards.forEach(o=>{if(o!==c&&o.box.querySelector("iframe"))showPoster(o)});
+  c.box.innerHTML="";
+  const f=makeFrame(v.link,v.title);
+  f.loading="eager";
+  c.box.classList.add("loading");
+  f.addEventListener("load",()=>c.box.classList.remove("loading"));
+  c.box.appendChild(f);
+}
+function applyShape(c){
+  c.box.classList.toggle("vertical",shapeOf(c.v)==="vertical");
+}
+function detectShape(c){
+  const v=c.v;
+  if(v.ratio==="vertical"||v.ratio==="wide")return;
+  if(ytId(v.link)&&!v.cover)return;
+  const t=thumbUrl(v);if(!t)return;
+  const im=new Image();im.referrerPolicy="no-referrer";
+  im.onload=()=>{if(im.naturalWidth&&im.naturalHeight){v._shape=im.naturalHeight>im.naturalWidth?"vertical":"wide";applyShape(c)}};
+  im.src=t;
+}
+const fsOK=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+VIDEOS.forEach((v,i)=>{
+  v.title=v.title||("Video "+(i+1));
+  const el=document.createElement("article");el.className="vcard";
+  el.innerHTML='<div class="vplayer"></div><div class="vbody"><div class="vtop"><span class="vnum"></span><h3></h3></div><p class="vdesc"></p><div class="vactions"></div></div>';
+  el.querySelector(".vnum").textContent=i+1;
+  el.querySelector("h3").textContent=v.title;
+  const d=el.querySelector(".vdesc");if(v.description)d.textContent=v.description;else d.remove();
+  const c={v:v,box:el.querySelector(".vplayer")};
+  const acts=el.querySelector(".vactions");
+  const sb=document.createElement("button");sb.type="button";sb.className="vbtn vshape-card";
+  sb.textContent="\u2194 Horizontal";
+  sb.onclick=()=>{
+    if(isShare(v.link)){window.open(v.link,"_blank","noopener");return}
+    if(phoneMQ.matches){openViewer(c,true);return}
+    if(!c.box.querySelector("iframe"))play(c);
+    if(fsOK)(c.box.requestFullscreen||c.box.webkitRequestFullscreen).call(c.box);
+  };
+  acts.appendChild(sb);
+  if(fsOK||true){
+    const fb=document.createElement("button");fb.type="button";fb.className="vbtn";fb.textContent="\u26F6 Buong screen";
+    fb.onclick=()=>{if(phoneMQ.matches){openViewer(c);return}if(!c.box.querySelector("iframe"))play(c);if(fsOK)(c.box.requestFullscreen||c.box.webkitRequestFullscreen).call(c.box)};
+    acts.appendChild(fb);
+  }
+  const ob=document.createElement("a");ob.className="vbtn";ob.target="_blank";ob.rel="noopener";ob.href=v.link;ob.textContent=driveId(v.link)?"\u2601 Buksan sa Drive":ytId(v.link)?"\u25B6 Buksan sa YouTube":"\u2197 Buksan ang link";
+  acts.appendChild(ob);
+  cards.push(c);stack.appendChild(el);
+  applyShape(c);showPoster(c);detectShape(c);
+});
+
+const obs = document.querySelector(".observation-video");
+if(OBSERVATION_VIDEO){
+  obs.appendChild(makeFrame(OBSERVATION_VIDEO, "Observation Well"));
+}else{
+  obs.remove();
+  document.querySelector(".observation-box").style.gridTemplateColumns = "1fr";
+}
+</script>
+
+<script>
+
+/* =========================================================
+MOBILE MENU
+========================================================= */
+
+function toggleMenu(){
+
+const nav =
+document.getElementById("navLinks");
+
+nav.classList.toggle("active");
+
+}
+
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+document
+.getElementById("navLinks")
+.classList
+.remove("active");
+
+});
+
+});
+
+
+/* =========================================================
+QUESTION SETUP
+========================================================= */
+
+/* =========================================================
+QUESTION BANK
+=========================================================
+
+IMPORTANT:
+
+Magdagdag ng questions dito.
+
+Ang system ay automatic na pipili
+ng 10 questions bawat araw.
+
+FORMAT:
+
+{
+q:"Question",
+a:"Option A",
+b:"Option B",
+c:"Option C",
+d:"Option D",
+answer:"a"
+}
+
+========================================================= */
+
+const questionBank = [
+
+/* =====================================================
+1
+===================================================== */
+
+{
+q:"Ano ang ibig sabihin ng AWD?",
+a:"Alternate Wetting and Drying",
+b:"Automatic Water Distribution",
+c:"Agricultural Water Development",
+d:"Alternate Water Delivery",
+
+answer:"a"
+},
+
+
+/* =====================================================
+2
+===================================================== */
+
+{
+q:"Ano ang pangunahing layunin ng AWD?",
+a:"Dagdagan ang paggamit ng tubig",
+b:"Magtipid ng tubig irigasyon",
+c:"Pabilisin ang pag-aani",
+d:"Dagdagan ang lalim ng tubig",
+
+answer:"b"
+},
+
+
+/* =====================================================
+3
+===================================================== */
+
+{
+q:"Gaano kalaking pagtitipid sa tubig irigasyon ang maaaring makamit sa AWD?",
+a:"5–10%",
+b:"10–15%",
+c:"25–30%",
+d:"50–60%",
+
+answer:"c"
+},
+
+
+/* =====================================================
+4
+===================================================== */
+
+{
+q:"Kailan sinisimulan ang AWD pagkatapos ng lipat-tanim o sabog-tanim?",
+a:"5 araw",
+b:"10 araw",
+c:"20 araw",
+d:"40 araw",
+
+answer:"c"
+},
+
+
+/* =====================================================
+5
+===================================================== */
+
+{
+q:"Hanggang gaano kataas ang tubig kapag nagpapatubig gamit ang AWD?",
+a:"2 sm",
+b:"5 sm",
+c:"10 sm",
+d:"15 sm",
+
+answer:"b"
+},
+
+
+/* =====================================================
+6
+===================================================== */
+
+{
+q:"Ano ang ginagamit bilang gabay upang malaman kung kailan magpapatubig?",
+a:"Rain gauge",
+b:"Observation Well",
+c:"Tractor",
+d:"Rice harvester",
+
+answer:"b"
+},
+
+
+/* =====================================================
+7
+===================================================== */
+
+{
+q:"Kailan dapat bisitahin ang Observation Well bago magpatubig?",
+a:"Isang araw bago magpatubig",
+b:"Pitong araw bago magpatubig",
+c:"Dalawang linggo bago magpatubig",
+d:"Pagkatapos umani",
+
+answer:"a"
+},
+
+
+/* =====================================================
+8
+===================================================== */
+
+{
+q:"Ilang araw matapos magpatubig dapat muling bisitahin ang Observation Well?",
+a:"1 araw",
+b:"3 o 4 na araw",
+c:"10 araw",
+d:"20 araw",
+
+answer:"b"
+},
+
+
+/* =====================================================
+9
+===================================================== */
+
+{
+q:"Kailan lamang dapat magpatubig batay sa Observation Well?",
+a:"Kapag palaging may tubig",
+b:"Kapag walang nakikitang tubig",
+c:"Kapag umuulan",
+d:"Kapag mataas ang palay",
+
+answer:"b"
+},
+
+
+/* =====================================================
+10
+===================================================== */
+
+{
+q:"Gaano kalayo dapat ilagay ang Observation Well mula sa pilapil?",
+a:"Hindi hihigit sa 1 metro",
+b:"3 metro",
+c:"5 metro",
+d:"10 metro",
+
+answer:"a"
+},
+
+
+/* =====================================================
+11
+===================================================== */
+
+{
+q:"Kailan dapat isagawa ang paglalagay ng Observation Well?",
+a:"1–2 linggo matapos maglipat-tanim",
+b:"30 araw bago magtanim",
+c:"Sa araw ng pag-aani",
+d:"Pagkatapos umani",
+
+answer:"a"
+},
+
+
+/* =====================================================
+12
+===================================================== */
+
+{
+q:"Ano ang markang ginagamit sa Observation Well kapag tag-ulan?",
+a:"DS",
+b:"WS",
+c:"OW",
+d:"AWD",
+
+answer:"b"
+},
+
+
+/* =====================================================
+13
+===================================================== */
+
+{
+q:"Ano ang markang ginagamit sa Observation Well kapag tag-araw?",
+a:"WS",
+b:"DS",
+c:"OW",
+d:"GHG",
+
+answer:"b"
+},
+
+
+/* =====================================================
+14
+===================================================== */
+
+{
+q:"Paano dapat ayusin ang Observation Well?",
+a:"Nakahiga",
+b:"Nakatagilid",
+c:"Patayo",
+d:"Nakabaon nang pahiga",
+
+answer:"c"
+},
+
+
+/* =====================================================
+15
+===================================================== */
+
+{
+q:"Ano ang dapat alisin sa loob ng Observation Well kapag ini-install ito?",
+a:"Tubig ulan",
+b:"Putik",
+c:"Binhi",
+d:"Pataba",
+
+answer:"b"
+},
+
+
+/* =====================================================
+16
+===================================================== */
+
+{
+q:"Ano ang dapat gawin isang araw bago mag-abono?",
+a:"Magpatubig ng 5 sm",
+b:"Huwag magpatubig",
+c:"Mag-ani",
+d:"Mag-drain ng tubig",
+
+answer:"a"
+},
+
+
+/* =====================================================
+17
+===================================================== */
+
+{
+q:"Gaano kalalim ang tubig isang araw bago mag-abono?",
+a:"1 sm",
+b:"3 sm",
+c:"5 sm",
+d:"10 sm",
+
+answer:"c"
+},
+
+
+/* =====================================================
+18
+===================================================== */
+
+{
+q:"Ilang sentimetro ng tubig ang dapat nasa pinitak sa loob ng 7 araw makalipas ang pag-aabono?",
+a:"1–2 sm",
+b:"3–5 sm",
+c:"6–8 sm",
+d:"10–15 sm",
+
+answer:"b"
+},
+
+
+/* =====================================================
+19
+===================================================== */
+
+{
+q:"Ano ang dapat panatilihin sa panahon ng pamumulaklak?",
+a:"5 sm na taas ng tubig",
+b:"Walang tubig",
+c:"15 sm na tubig",
+d:"20 sm na tubig",
+
+answer:"a"
+},
+
+
+/* =====================================================
+20
+===================================================== */
+
+{
+q:"Bakit pinananatili ang 5 sm na tubig sa panahon ng pamumulaklak?",
+a:"Para maiwasan ang tulyapis o kalog na butil dulot ng kakulangan sa tubig",
+b:"Para mapabilis ang pag-aani",
+c:"Para dumami ang damo",
+d:"Para tumaas ang pilapil",
+
+answer:"a"
+},
+
+
+/* =====================================================
+21
+===================================================== */
+
+{
+q:"Ano ang tawag sa unfilled grains na binanggit sa AWD guide?",
+a:"Tulyapis",
+b:"Kalog",
+c:"Pilapil",
+d:"WS",
+
+answer:"a"
+},
+
+
+/* =====================================================
+22
+===================================================== */
+
+{
+q:"Ano ang tawag sa half-filled grains na binanggit sa AWD guide?",
+a:"Tulyapis",
+b:"Kalog",
+c:"DS",
+d:"OW",
+
+answer:"b"
+},
+
+
+/* =====================================================
+23
+===================================================== */
+
+{
+q:"Kailan ang huling patubig para sa lupang buhaghag o galas?",
+a:"1 araw bago umani",
+b:"3 araw bago umani",
+c:"7 araw bago umani",
+d:"20 araw bago umani",
+
+answer:"c"
+},
+
+
+/* =====================================================
+24
+===================================================== */
+
+{
+q:"Kailan ang huling patubig para sa lupang lagkitin?",
+a:"1–2 araw bago umani",
+b:"5 araw bago umani",
+c:"10–14 araw bago umani",
+d:"30 araw bago umani",
+
+answer:"c"
+},
+
+
+/* =====================================================
+25
+===================================================== */
+
+{
+q:"Ano ang isa sa mga benepisyo ng AWD?",
+a:"Mas maraming tubig ang ginagamit",
+b:"Mapapalawak ang mapapatubigan sa isang patubigan",
+c:"Hindi na kailangan ng Observation Well",
+d:"Palaging puno ng tubig ang palayan",
+
+answer:"b"
+},
+
+
+/* =====================================================
+26
+===================================================== */
+
+{
+q:"Ano ang maaaring makatulong sa pagsugpo ng ilang sakit at peste sa pagpapalayan?",
+a:"AWD",
+b:"Mas mataas na tubig",
+c:"Mas maraming patubig",
+d:"Pag-iwan sa palayan na baha",
+
+answer:"a"
+},
+
+
+/* =====================================================
+27
+===================================================== */
+
+{
+q:"Ano ang environmental benefit ng AWD?",
+a:"Nababawasan ang greenhouse gas mula sa palayang palaging may tubig",
+b:"Nadaragdagan ang greenhouse gas",
+c:"Nawawala ang lahat ng greenhouse gas",
+d:"Walang epekto sa kapaligiran",
+
+answer:"a"
+},
+
+
+/* =====================================================
+28
+===================================================== */
+
+{
+q:"Ano ang maaaring mabawasan sa mga samahang nagpapatubig dahil sa AWD?",
+a:"Hindi pagkakaunawaan",
+b:"Ani",
+c:"Tubig",
+d:"Palay",
+
+answer:"a"
+},
+
+
+/* =====================================================
+29
+===================================================== */
+
+{
+q:"Ano ang dapat piliin kapag naglalagay ng Observation Well?",
+a:"Pinitak na kumakatawan sa kabuuan ng bukid",
+b:"Pinakamaliit na pinitak lamang",
+c:"Pinakamalapit na bahay",
+d:"Lugar na walang palay",
+
+answer:"a"
+},
+
+
+/* =====================================================
+30
+===================================================== */
+
+{
+q:"Ano ang ibig sabihin ng WS sa Observation Well guide?",
+a:"Markang ginagamit kapag tag-ulan",
+b:"Markang ginagamit kapag tag-araw",
+c:"Marka para sa pag-aani",
+d:"Marka para sa pataba",
+
+answer:"a"
+},
+
+
+/* =====================================================
+31
+===================================================== */
+
+{
+q:"Ano ang ibig sabihin ng DS sa Observation Well guide?",
+a:"Markang ginagamit kapag tag-ulan",
+b:"Markang ginagamit kapag tag-araw",
+c:"Marka para sa pag-aani",
+d:"Marka para sa binhi",
+
+answer:"b"
+},
+
+
+/* =====================================================
+32
+===================================================== */
+
+{
+q:"Ano ang dapat siguraduhin sa mga marka ng Observation Well?",
+a:"Pantay sa lupa",
+b:"Nakataas nang 20 sm",
+c:"Nakatagilid",
+d:"Nakatago sa putik",
+
+answer:"a"
+},
+
+
+/* =====================================================
+33
+===================================================== */
+
+{
+q:"Ano ang maaaring mapalawak kapag ginagamit ang AWD?",
+a:"Mapapatubigan sa isang patubigan",
+b:"Lalim ng tubig",
+c:"Dami ng peste",
+d:"Dami ng putik",
+
+answer:"a"
+},
+
+
+/* =====================================================
+34
+===================================================== */
+
+{
+q:"Ano ang pangunahing sinusubaybayan gamit ang Observation Well?",
+a:"Kondisyon ng tubig sa ilalim ng lupa",
+b:"Taas ng palay",
+c:"Dami ng binhi",
+d:"Bilang ng magsasaka",
+
+answer:"a"
+},
+
+
+/* =====================================================
+35
+===================================================== */
+
+{
+q:"Ano ang pangunahing konsepto ng Alternate Wetting and Drying?",
+a:"Salit-salitang basa at tuyo na pamamahala ng tubig",
+b:"Palaging pagbaha sa palayan",
+c:"Walang patubig sa buong panahon",
+d:"Pagpapatubig araw-araw",
+
+answer:"a"
+},
+
+
+/* =====================================================
+36
+===================================================== */
+
+{
+q:"Ano ang dapat gawin kung walang nakikitang tubig sa Observation Well?",
+a:"Magpatubig",
+b:"Huwag nang magpatubig kailanman",
+c:"Mag-ani agad",
+d:"Mag-abono agad",
+
+answer:"a"
+},
+
+
+/* =====================================================
+37
+===================================================== */
+
+{
+q:"Ano ang dapat gawin pagkatapos magpatubig?",
+a:"Bisitahin muli ang Observation Well makalipas ang 3 o 4 na araw",
+b:"Huwag nang tingnan ang bukid",
+c:"Mag-ani agad",
+d:"Tanggalin ang Observation Well",
+
+answer:"a"
+},
+
+
+/* =====================================================
+38
+===================================================== */
+
+{
+q:"Ano ang dapat gawin sa Observation Well kapag ini-install?",
+a:"Patayong ibaon habang iniikot sa lupa",
+b:"Ilagay nang pahiga",
+c:"Ilagay sa gitna ng kanal",
+d:"Iwan sa ibabaw ng lupa",
+
+answer:"a"
+},
+
+
+/* =====================================================
+39
+===================================================== */
+
+{
+q:"Ano ang pangunahing gamit ng 5 sm na reference sa AWD?",
+a:"Gabay sa taas o lalim ng tubig sa patubig",
+b:"Sukat ng binhi",
+c:"Sukat ng palay",
+d:"Sukat ng pilapil",
+
+answer:"a"
+},
+
+
+/* =====================================================
+40
+===================================================== */
+
+{
+q:"Ano ang maaaring maging epekto ng AWD sa greenhouse gas emissions?",
+a:"Mababawasan ang ibinubugang greenhouse gas mula sa palayang palaging may tubig",
+b:"Doble ang greenhouse gas",
+c:"Walang anumang kaugnayan",
+d:"Awtomatikong mawawala lahat ng greenhouse gas",
+
+answer:"a"
+}
+
+];
+
+
+/* =========================================================
+DAILY QUIZ ENGINE
+=========================================================
+
+HOW IT WORKS:
+
+1. Kinukuha ang today's date.
+2. Ginagawa itong numeric seed.
+3. Gamit ang seed, pumipili ng 10 questions.
+4. Parehong date = parehong questions.
+5. Kinabukasan = bagong set.
+
+========================================================= */
+
+
+/* =========================================================
+CREATE DATE KEY
+========================================================= */
+
+function getDateKey(){
+
+const today = new Date();
+
+return (
+
+today.getFullYear()
++ "-" +
+
+String(
+today.getMonth()+1
+).padStart(2,"0")
++ "-" +
+
+String(
+today.getDate()
+).padStart(2,"0")
+
+);
+
+}
+
+
+/* =========================================================
+CREATE NUMERIC SEED
+========================================================= */
+
+function createSeed(dateString){
+
+let seed = 0;
+
+for(
+let i=0;
+i<dateString.length;
+i++
+){
+
+seed =
+(
+seed * 31
++
+dateString.charCodeAt(i)
+)
+% 2147483647;
+
+}
+
+return seed;
+
+}
+
+
+/* =========================================================
+SEEDED RANDOM
+========================================================= */
+
+function seededRandom(seed){
+
+let value =
+seed;
+
+return function(){
+
+value =
+(
+value * 16807
+)
+% 2147483647;
+
+return (
+value - 1
+) / 2147483646;
+
+};
+
+}
+
+
+/* =========================================================
+SHUFFLE USING DAILY SEED
+========================================================= */
+
+function seededShuffle(array,seed){
+
+const random =
+seededRandom(seed);
+
+const copy =
+[...array];
+
+for(
+let i=copy.length-1;
+i>0;
+i--
+){
+
+const j =
+Math.floor(
+random() * (i+1)
+);
+
+[
+copy[i],
+copy[j]
+] =
+[
+copy[j],
+copy[i]
+];
+
+}
+
+return copy;
+
+}
+
+
+/* =========================================================
+GENERATE TODAY'S QUESTIONS
+========================================================= */
+
+function getTodaysQuestions(){
+
+const dateKey =
+getDateKey();
+
+const seed =
+createSeed(dateKey);
+
+
+/*
+
+Shuffle the complete question bank
+using today's date.
+
+*/
+
+const shuffled =
+seededShuffle(
+questionBank,
+seed
+);
+
+
+/*
+
+Take exactly 10.
+
+*/
+
+return shuffled.slice(
+0,
+10
+);
+
+}
+
+
+/* =========================================================
+DISPLAY DATE
+========================================================= */
+
+function displayQuizDate(){
+
+const today =
+new Date();
+
+const formatted =
+today.toLocaleDateString(
+"en-PH",
+{
+weekday:"long",
+year:"numeric",
+month:"long",
+day:"numeric"
+}
+);
+
+document
+.getElementById(
+"quizDate"
+)
+.textContent =
+formatted;
+
+}
+
+
+/* =========================================================
+GENERATE QUIZ HTML
+========================================================= */
+
+let todaysQuestions =
+[];
+
+
+function generateQuiz(){
+
+todaysQuestions =
+getTodaysQuestions();
+
+
+const container =
+document.getElementById(
+"quizContainer"
+);
+
+
+container.innerHTML =
+"";
+
+
+todaysQuestions.forEach(
+(question,index)=>{
+
+
+const questionNumber =
+index + 1;
+
+
+const questionHTML = `
+
+<div
+class="question"
+data-question="${index}">
+
+<h3>
+${questionNumber}.
+${question.q}
+</h3>
+
+
+<label class="option">
+
+<input
+type="radio"
+name="q${index}"
+value="a">
+
+<span>
+A. ${question.a}
+</span>
+
+</label>
+
+
+<label class="option">
+
+<input
+type="radio"
+name="q${index}"
+value="b">
+
+<span>
+B. ${question.b}
+</span>
+
+</label>
+
+
+<label class="option">
+
+<input
+type="radio"
+name="q${index}"
+value="c">
+
+<span>
+C. ${question.c}
+</span>
+
+</label>
+
+
+<label class="option">
+
+<input
+type="radio"
+name="q${index}"
+value="d">
+
+<span>
+D. ${question.d}
+</span>
+
+</label>
+
+</div>
+
+`;
+
+
+container.insertAdjacentHTML(
+"beforeend",
+questionHTML
+);
+
+});
+
+
+/*
+
+Add submit button after
+questions.
+
+*/
+
+container.insertAdjacentHTML(
+
+"beforeend",
+
+`
+
+<button
+type="button"
+class="quiz-button"
+onclick="checkDailyQuiz()">
+
+✓ I-submit ang Aking Sagot
+
+</button>
+
+`
+
+);
+
+
+/*
+
+Show question count.
+
+*/
+
+document
+.getElementById(
+"quizSetInfo"
+)
+.textContent =
+
+"10 bagong AWD questions para sa araw na ito. Bukas ay automatic na ibang set ang lalabas.";
+
+}
+
+
+/* =========================================================
+CHECK DAILY QUIZ
+========================================================= */
+
+function checkDailyQuiz(){
+
+let score = 0;
+
+let answered = 0;
+
+const total =
+todaysQuestions.length;
+
+
+/*
+
+Remove old feedback.
+
+*/
+
+document
+.querySelectorAll(
+".quiz-feedback"
+)
+.forEach(
+element =>
+element.remove()
+);
+
+
+/*
+
+Remove old classes.
+
+*/
+
+document
+.querySelectorAll(
+".option"
+)
+.forEach(
+option=>{
+
+option.classList.remove(
+"correct-option",
+"wrong-answer"
+);
+
+});
+
+
+/*
+
+Check every question.
+
+*/
+
+todaysQuestions.forEach(
+(question,index)=>{
+
+
+const questionBox =
+document.querySelector(
+`[data-question="${index}"]`
+);
+
+
+const selected =
+questionBox.querySelector(
+`input[name="q${index}"]:checked`
+);
+
+
+const options =
+questionBox.querySelectorAll(
+".option"
+);
+
+
+/*
+
+No answer.
+
+*/
+
+if(!selected){
+
+const feedback =
+document.createElement(
+"div"
+);
+
+feedback.className =
+"quiz-feedback unanswered-feedback";
+
+feedback.innerHTML =
+
+"⚠️ <b>WALANG SAGOT</b> — Pakisagutan ang question na ito.";
+
+questionBox.appendChild(
+feedback
+);
+
+return;
+
+}
+
+
+answered++;
+
+
+/*
+
+Mark answers.
+
+*/
+
+options.forEach(
+option=>{
+
+const input =
+option.querySelector(
+"input"
+);
+
+
+/*
+
+Correct answer.
+
+*/
+
+if(
+input.value ===
+question.answer
+){
+
+option.classList.add(
+"correct-option"
+);
+
+}
+
+
+/*
+
+Wrong selected answer.
+
+*/
+
+if(
+input.checked &&
+input.value !==
+question.answer
+){
+
+option.classList.add(
+"wrong-answer"
+);
+
+}
+
+});
+
+
+/*
+
+Correct.
+
+*/
+
+if(
+selected.value ===
+question.answer
+){
+
+score++;
+
+const feedback =
+document.createElement(
+"div"
+);
+
+feedback.className =
+"quiz-feedback correct-feedback";
+
+feedback.innerHTML =
+
+"✅ <b>CORRECT!</b> Tama ang iyong sagot.";
+
+questionBox.appendChild(
+feedback
+);
+
+}
+
+
+/*
+
+Wrong.
+
+*/
+
+else{
+
+const feedback =
+document.createElement(
+"div"
+);
+
+feedback.className =
+"quiz-feedback wrong-feedback";
+
+feedback.innerHTML =
+
+"❌ <b>WRONG!</b> Ang tamang sagot ay naka-highlight na berde.";
+
+questionBox.appendChild(
+feedback
+);
+
+}
+
+});
+
+
+/*
+
+Update progress.
+
+*/
+
+const progress =
+document.getElementById(
+"quizProgress"
+);
+
+progress.style.width =
+(
+answered /
+total *
+100
+)
++
+"%";
+
+
+/*
+
+Show result.
+
+*/
+
+const result =
+document.getElementById(
+"quizResult"
+);
+
+result.style.display =
+"block";
+
+
+/*
+
+Incomplete quiz.
+
+*/
+
+if(
+answered <
+total
+){
+
+result.innerHTML = `
+
+⚠️
+
+<strong>
+${answered}/${total}
+</strong>
+
+questions pa lamang ang nasasagutan.
+
+<br>
+
+Pakisagutan muna lahat ng questions.
+
+`;
+
+result.style.background =
+"#fff8df";
+
+result.style.color =
+"#695817";
+
+result.scrollIntoView({
+
+behavior:"smooth",
+
+block:"center"
+
+});
+
+return;
+
+}
+
+
+/*
+
+Score message.
+
+*/
+
+let message = "";
+
+
+if(score === 10){
+
+message = `
+
+🏆 <b>PERFECT SCORE!</b>
+
+<br>
+
+Napakahusay!
+Alam na alam mo ang AWD.
+
+`;
+
+}
+
+else if(score >= 8){
+
+message = `
+
+🎉 <b>NAPAKAHUSAY!</b>
+
+<br>
+
+Maganda ang iyong kaalaman
+tungkol sa AWD.
+
+`;
+
+}
+
+else if(score >= 6){
+
+message = `
+
+👏 <b>MAGALING!</b>
+
+<br>
+
+May magandang kaalaman ka na
+tungkol sa AWD.
+
+`;
+
+}
+
+else if(score >= 4){
+
+message = `
+
+🌱 <b>MAGANDANG SIMULA!</b>
+
+<br>
+
+Balikan ang AWD guide
+at subukan muli.
+
+`;
+
+}
+
+else{
+
+message = `
+
+📚 <b>KAILANGAN PA NG REVIEW</b>
+
+<br>
+
+Balikan ang AWD learning materials
+at subukan muli.
+
+`;
+
+}
+
+
+/*
+
+Display score.
+
+*/
+
+result.innerHTML = `
+
+<div class="score-number">
+
+${score}
+
+<span>
+/
+${total}
+</span>
+
+</div>
+
+
+<div class="score-message">
+
+${message}
+
+</div>
+
+
+<button
+type="button"
+class="retake-button"
+onclick="resetDailyQuiz()">
+
+↻ Sagutan Ulit
+
+</button>
+
+`;
+
+
+if(score===total){ showCertificateForm(result); }
+result.style.background =
+"#e8f4fb";
+
+result.style.color =
+"#27323a";
+
+
+result.scrollIntoView({
+
+behavior:"smooth",
+
+block:"center"
+
+});
+
+}
+
+
+/* =========================================================
+RESET QUIZ
+========================================================= */
+
+function resetDailyQuiz(){
+
+generateQuiz();
+
+
+const result =
+document.getElementById(
+"quizResult"
+);
+
+result.style.display =
+"none";
+
+result.innerHTML =
+"";
+
+
+document
+.getElementById(
+"quiz"
+)
+.scrollIntoView({
+
+behavior:"smooth",
+
+block:"start"
+
+});
+
+}
+
+
+/* =========================================================
+LIVE PROGRESS
+========================================================= */
+
+document.addEventListener(
+"change",
+function(event){
+
+if(
+event.target.matches(
+'input[type="radio"]'
+)
+){
+
+let answered = 0;
+
+todaysQuestions.forEach(
+(question,index)=>{
+
+const selected =
+document.querySelector(
+`input[name="q${index}"]:checked`
+);
+
+if(selected){
+answered++;
+}
+
+});
+
+
+const progress =
+document.getElementById(
+"quizProgress"
+);
+
+
+progress.style.width =
+(
+answered /
+todaysQuestions.length *
+100
+)
++
+"%";
+
+}
+
+});
+
+
+/* =========================================================
+SCROLL REVEAL
+========================================================= */
+
+const observer =
+new IntersectionObserver(
+
+entries=>{
+
+entries.forEach(
+entry=>{
+
+if(
+entry.isIntersecting
+){
+
+entry.target
+.classList
+.add("show");
+
+}
+
+});
+
+},
+
+{
+threshold:.08
+}
+
+);
+
+
+document
+.querySelectorAll(
+".reveal"
+)
+.forEach(
+element=>{
+
+observer.observe(element);
+
+});
+
+
+/* =========================================================
+INITIALIZE
+========================================================= */
+
+displayQuizDate();
+
+generateQuiz();
+
+
+</script>
+
+
+<script>
+/* =========================================================
+   CERTIFICATE (para sa PERFECT SCORE)
+========================================================= */
+function showCertificateForm(result){
+  const box = document.createElement("div");
+  box.className = "cert-box";
+  box.innerHTML =
+    '<h3>\uD83C\uDF93 Kunin ang iyong Certificate!</h3>' +
+    '<p>Isulat ang buong pangalan mo para sa certificate.</p>' +
+    '<input type="text" id="certName" maxlength="40" placeholder="Hal. Juan Dela Cruz" autocomplete="name">' +
+    '<div class="cert-actions"><button type="button" id="certMake">Gumawa ng Certificate</button>' +
+    '<button type="button" class="alt" id="certSave" style="display:none">\u2B07 I-save (PNG)</button></div>' +
+    '<canvas id="certCanvas" width="1600" height="1130"></canvas>';
+  result.appendChild(box);
+  document.getElementById("certMake").onclick = makeCertificate;
+  document.getElementById("certName").addEventListener("keydown", e => { if(e.key === "Enter") makeCertificate(); });
+}
+
+function makeCertificate(){
+  const input = document.getElementById("certName");
+  const name = input.value.trim().replace(/\s+/g," ");
+  if(!name){ input.focus(); input.style.borderColor = "#FA4616"; return; }
+  const logo = new Image();
+  logo.crossOrigin = "anonymous";
+  let done = false;
+  const go = ok => { if(done) return; done = true; drawCertificate(name, ok ? logo : null); };
+  logo.onload = () => go(true);
+  logo.onerror = () => go(false);
+  logo.src = (typeof LOGO_SRC !== "undefined") ? LOGO_SRC : "";
+  setTimeout(() => go(false), 4000);
+}
+
+function drawCertificate(name, logo){
+  const c = document.getElementById("certCanvas"), x = c.getContext("2d");
+  const W = c.width, H = c.height, SLATE = "#333F48", SKY = "#62B5E5", ORANGE = "#FA4616", GREY = "#C8C9C7";
+  const SANS = '"Segoe UI", Arial, sans-serif';
+  x.fillStyle = "#fff"; x.fillRect(0,0,W,H);
+  x.fillStyle = "#f5f9fc"; x.fillRect(60,60,W-120,H-120);
+  x.strokeStyle = SLATE; x.lineWidth = 14; x.strokeRect(40,40,W-80,H-80);
+  x.strokeStyle = SKY; x.lineWidth = 4; x.strokeRect(70,70,W-140,H-140);
+  x.fillStyle = SKY; x.fillRect(0,0,W,22); x.fillStyle = ORANGE; x.fillRect(0,H-22,W,22);
+  x.textAlign = "center"; x.textBaseline = "alphabetic";
+
+  let y = 130;
+  if(logo){
+    const h = 130, w = Math.min(420, logo.width/logo.height*h);
+    x.drawImage(logo, W/2-w/2, y, w, h);
+  }else{
+    x.fillStyle = SLATE; x.font = "800 44px "+SANS; x.fillText("OSTROM CLIMATE", W/2, y+70);
+  }
+  x.fillStyle = SLATE; x.font = "800 82px Georgia, serif"; x.fillText("CERTIFICATE", W/2, 400);
+  x.fillStyle = SKY; x.font = "700 34px "+SANS; x.fillText("O F   C O M P L E T I O N", W/2, 455);
+  x.fillStyle = ORANGE; x.fillRect(W/2-80, 485, 160, 6);
+
+  x.fillStyle = "#5f6b75"; x.font = "28px "+SANS; x.fillText("Ito ay buong pagmamalaking iginagawad kay", W/2, 560);
+
+  let size = 120; x.font = "italic 700 "+size+"px Georgia, serif";
+  while(x.measureText(name).width > W-300 && size > 40){ size -= 4; x.font = "italic 700 "+size+"px Georgia, serif"; }
+  x.fillStyle = SLATE; x.fillText(name, W/2, 700);
+  x.strokeStyle = GREY; x.lineWidth = 3; x.beginPath(); x.moveTo(300,730); x.lineTo(W-300,730); x.stroke();
+
+  x.fillStyle = "#333F48"; x.font = "30px "+SANS;
+  x.fillText("dahil sa matagumpay na pagtatapos ng", W/2, 800);
+  x.font = "800 38px "+SANS; x.fillText("Alternate Wetting and Drying (AWD) Farmer Learning Quiz", W/2, 856);
+  x.fillStyle = ORANGE; x.font = "800 34px "+SANS; x.fillText("PERFECT SCORE: 10 / 10", W/2, 916);
+
+  const date = new Date().toLocaleDateString("fil-PH",{year:"numeric",month:"long",day:"numeric"});
+  x.fillStyle = "#333F48"; x.font = "26px "+SANS; x.textAlign = "left";
+  x.fillText(date, 220, 1024);
+  x.strokeStyle = GREY; x.beginPath(); x.moveTo(200,1036); x.lineTo(560,1036); x.stroke();
+  x.fillStyle = "#5f6b75"; x.font = "20px "+SANS; x.fillText("Petsa", 220, 1066);
+
+  x.textAlign = "right"; x.fillStyle = "#333F48"; x.font = "26px "+SANS;
+  x.fillText("Ostrom Climate Solutions, Inc.", W-220, 1024);
+  x.beginPath(); x.moveTo(W-620,1036); x.lineTo(W-200,1036); x.stroke();
+  x.fillStyle = "#5f6b75"; x.font = "20px "+SANS; x.fillText("Nagbigay", W-220, 1066);
+
+  c.style.display = "block";
+  const save = document.getElementById("certSave");
+  save.style.display = "inline-block";
+  save.onclick = () => {
+    c.toBlob(b => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(b);
+      a.download = "AWD-Certificate-" + name.replace(/[^\w]+/g,"-") + ".png";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }, "image/png");
+  };
+  c.scrollIntoView({behavior:"smooth", block:"center"});
+}
+</script>
+
+
+<script>
+/* ============ FGRM: kusang nagpapadala sa email mo ============
+   1) Palitan ang FGRM_EMAIL sa ibaba ng email mo.
+   2) I-upload ang portal sa hosting (hindi gagana kapag binuksan lang bilang file).
+   3) Ang UNANG submission ay magpapadala ng activation email mula sa FormSubmit
+      sa inbox mo. I-click ang "Activate". Pagkatapos nito, automatic na ang lahat. */
+const FGRM_EMAIL = "leandrotecson45@gmail.com";
+(function(){
+  const $ = id => document.getElementById(id);
+  const form=$("fgrmForm"); if(!form) return;
+  const msg=$("fgrmMsg"), status=$("fgrmStatus"), btn=$("fgrmBtn");
+  const anon=$("fgrmAnon"), ident=$("fgrmIdentity");
+  msg.addEventListener("input",()=>{$("fgrmCount").textContent=msg.value.length+" / 2000"});
+  anon.addEventListener("change",()=>{
+    ident.style.display=anon.checked?"none":"";
+    if(anon.checked){$("fgrmName").value="";$("fgrmContact").value=""}
+  });
+  function showErr(t){status.textContent=t;status.className="fgrm-status err"}
+  function refNo(){
+    const d=new Date(),p=n=>String(n).padStart(2,"0");
+    const r=Math.random().toString(36).slice(2,6).toUpperCase();
+    return "FGRM-"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+"-"+r;
+  }
+  form.addEventListener("submit",async e=>{
+    e.preventDefault(); status.className="fgrm-status";
+    if($("fgrmHp").value) return; /* bot */
+    const text=msg.value.trim();
+    if(text.length<10){showErr("Pakisulat ang mensahe mo (kahit 10 letra man lang).");msg.focus();return}
+    if(/PALITAN-NG-EMAIL/.test(FGRM_EMAIL)){showErr("Hindi pa nakaset ang email ng receiver. Ilagay ang email sa FGRM_EMAIL sa code.");return}
+    try{
+      const last=+localStorage.getItem("fgrmLast")||0;
+      if(Date.now()-last<30000){showErr("Sandali lang po. Maghintay ng ilang segundo bago magpadala ulit.");return}
+    }catch(_){}
+    const type=form.querySelector("input[name=type]:checked").value;
+    const ref=refNo();
+    const contact=$("fgrmContact").value.trim();
+    const body={
+      _subject:"["+ref+"] FGRM - "+type,
+      _template:"table",
+      _captcha:"false",
+      "Reference No.":ref,
+      "Uri":type,
+      "Paksa":$("fgrmTopic").value,
+      "Pangalan":anon.checked?"ANONYMOUS":($("fgrmName").value.trim()||"(hindi inilagay)"),
+      "Contact":anon.checked?"ANONYMOUS":(contact||"(hindi inilagay)"),
+      "Barangay / Lugar":$("fgrmPlace").value.trim()||"(hindi inilagay)",
+      "Mensahe":text,
+      "Petsa":new Date().toLocaleString("en-PH")
+    };
+    if(!anon.checked && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) body.email=contact; /* para ma-reply mo agad */
+    btn.disabled=true; btn.textContent="Ipinapadala...";
+    try{
+      const res=await fetch("https://formsubmit.co/ajax/"+encodeURIComponent(FGRM_EMAIL),{
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify(body)
+      });
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok || data.success==="false" || data.success===false) throw new Error(data.message||"failed");
+      try{localStorage.setItem("fgrmLast",String(Date.now()))}catch(_){}
+      $("fgrmRef").textContent=ref;
+      form.style.display="none"; $("fgrmDone").style.display="block"; $("fgrmDone").focus();
+    }catch(err){
+      showErr("Hindi naipadala. Pakisuri ang internet at subukan ulit.");
+    }finally{
+      btn.disabled=false; btn.textContent="Ipadala";
+    }
+  });
+  $("fgrmAgain").addEventListener("click",()=>{
+    form.reset(); ident.style.display=""; $("fgrmCount").textContent="0 / 2000";
+    $("fgrmDone").style.display="none"; form.style.display="";
+  });
+})();
+</script>
+</body>
+
+</html>
